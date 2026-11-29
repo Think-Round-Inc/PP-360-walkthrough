@@ -1,16 +1,9 @@
-/*
-*   Name: ViewerController.cs
-*   Description: this script is repsonsible for the viewer contorls the user uses
-*                in the self guided tour 
-*/
-
 using UnityEngine;
 
 public sealed class ViewerController : MonoBehaviour
 {
-    public bool viewerControllerActive = true;
+    [SerializeField] private bool viewerControllerActive = true;
     private bool settingsOpen;
-    [SerializeField] Transform headTransform;
     [SerializeField] float movementSpeed = 5f;
     [SerializeField, Min(0f), Tooltip("Turn speed at the default mouse sensitivity of 20.")]
     float rotationSpeed = 5f;
@@ -57,7 +50,11 @@ public sealed class ViewerController : MonoBehaviour
     public void SetSettingsOpen(bool value)
     {
         settingsOpen = value;
-        if (value) pendingLook = Vector2.zero;
+        if (value)
+        {
+            pendingLook = Vector2.zero;
+            Cursor.visible = true;
+        }
     }
 
     public void SetViewerControlsActive(bool value)

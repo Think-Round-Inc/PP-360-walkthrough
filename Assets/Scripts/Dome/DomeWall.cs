@@ -1,19 +1,21 @@
-﻿/*
-*   Name: DomeWall.cs
-*   Description: Placed on each DomeWall and manages that specific wall
-*/
-
 using TMPro;
 using UnityEngine;
 using UnityEngine.Events;
 
 [System.Serializable]
+public sealed class DomeArtwork
+{
+    public Sprite image;
+    public string title;
+    [TextArea(2, 20)] public string description;
+    [TextArea(2, 10)] public string summary;
+    [Tooltip("Guided tour section, such as Africa or Judaism.")] public string tourSection;
+}
+
+[System.Serializable]
 public sealed class DomeWallSpriteGroup
 {
-    public Sprite[] groupSprites;
-    public string[] groupTitles;
-    [TextArea(0, 20)] public string[] groupInfo;
-    [TextArea(0, 10)] public string[] groupShortInfo;
+    public DomeArtwork[] artwork = System.Array.Empty<DomeArtwork>();
 }
 
 public sealed class DomeWall : MonoBehaviour
@@ -30,6 +32,10 @@ public sealed class DomeWall : MonoBehaviour
     private string currentInfo;
     private Renderer wallRenderer;
     private int currentIndex = -1;
+
+    private DomeWallChanger changer;
+    internal DomeWallState Mode => changer != null ? changer.Mode : DomeWallState.Art;
+    internal void SetChanger(DomeWallChanger owner) => changer = owner;
 
     private void Awake()
     {
@@ -51,7 +57,7 @@ public sealed class DomeWall : MonoBehaviour
     
     private void SwitchWallSprite(int direction)
     {
-        DomeWallState state = DomeWallChanger.CurrentDomeWallState;
+        DomeWallState state = Mode;
         if (state == DomeWallState.Off)
         {
             ClearWallImage();
@@ -63,12 +69,12 @@ public sealed class DomeWall : MonoBehaviour
 
     private bool SwitchFromGroup(DomeWallSpriteGroup group, int direction)
     {
-        if (wallRenderer == null || group == null || group.groupSprites == null || group.groupSprites.Length == 0)
+        if (wallRenderer == null || group == null || group.artwork == null || group.artwork.Length == 0)
         {
             return false;
         }
 
-        int count = group.groupSprites.Length;
+        int count = group.artwork.Length;
 
         if (currentIndex < 0 || currentIndex >= count)
         {
@@ -79,22 +85,15 @@ public sealed class DomeWall : MonoBehaviour
             currentIndex = (currentIndex + direction + count) % count;
         }
 
-        currentSprite = group.groupSprites[currentIndex];
-        currentTitle = GetText(group.groupTitles, currentIndex);
-        currentInfo = GetText(group.groupInfo, currentIndex);
-
-        if (infoText != null){ infoText.text = GetText(group.groupShortInfo, currentIndex); }
+        var item = group.artwork[currentIndex];
+        currentSprite = item?.image;
+        currentTitle = item?.title ?? string.Empty;
+        currentInfo = item?.description ?? string.Empty;
+        if (infoText != null) infoText.text = item?.summary ?? string.Empty;
 
         wallRenderer.material.mainTexture = currentSprite != null ? currentSprite.texture : null;
 
         return true;
-    }
-
-    private static string GetText(string[] values, int index)
-    {
-        return values != null && index >= 0 && index < values.Length
-            ? values[index] ?? string.Empty
-            : string.Empty;
     }
 
     internal void ClearWallImage()

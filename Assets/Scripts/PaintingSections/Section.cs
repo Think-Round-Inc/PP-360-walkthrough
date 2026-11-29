@@ -1,15 +1,4 @@
-/*
-*   Name: Section.cs
-*   Description: Identifies a gallery section, sets the default color
-*                and initializes the painting screens for that section.
-*/              
-
 using UnityEngine;
-
-public static class SectionColorHolder
-{
-    public static Color EmptyScreenColor;
-}
 
 public enum SectionType
 {
@@ -30,7 +19,6 @@ public sealed class Section : MonoBehaviour
 
     private void Start()
     {
-        SectionColorHolder.EmptyScreenColor = missingPaintingScreenColor;
         SetAllPaintingTexturesFromPaintingData();
     }
 
@@ -41,7 +29,7 @@ public sealed class Section : MonoBehaviour
         PaintingData[] paintings = GetComponentsInChildren<PaintingData>();
         for (int i = 0; i < paintings.Length; i++)
         {
-            paintings[i].InitializePaintingData();
+            paintings[i].ApplyAppearance(missingPaintingScreenColor);
         }
     }
 }

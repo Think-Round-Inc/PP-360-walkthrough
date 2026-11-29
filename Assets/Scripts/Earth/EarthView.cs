@@ -1,8 +1,3 @@
-/*
-*   Name: EarthView.cs
-*   Description:    This script is reposnible for toggling the Earth Panels & Canvas.
-*/
-
 using UnityEngine;
 using UnityEngine.Events;
 
@@ -10,7 +5,6 @@ public sealed class EarthView : MonoBehaviour
 {
     [SerializeField] private Canvas earthViewCanvas;
     [SerializeField] private EarthViewPanel[] earthViewPanels = new EarthViewPanel[4];
-    [SerializeField] private GameObject viewerHead;
     [SerializeField] private UnityEvent onEarthViewCanvasOpened;
     [SerializeField] private UnityEvent onEarthViewCanvasClosed;
     [SerializeField] private UnityEvent<EarthViewPanel> onPanelOpened;
@@ -33,14 +27,14 @@ public sealed class EarthView : MonoBehaviour
 
     public void MoveToPanel(EarthViewPanel panelToMoveTo)
     {
-        foreach (EarthViewPanel panel in earthViewPanels)
+        int index = System.Array.IndexOf(earthViewPanels, panelToMoveTo);
+        if (index < 0 || panelToMoveTo == null) return;
+        currentPanelIndex = index;
+        foreach (var panel in earthViewPanels)
         {
-            if (panel == null) continue;
-
-            bool isRequestedPanel = panel == panelToMoveTo;
-            panel.gameObject.SetActive(isRequestedPanel);
-            if (isRequestedPanel) onPanelOpened?.Invoke(panel);
+            if (panel != null) panel.gameObject.SetActive(panel == panelToMoveTo);
         }
+        onPanelOpened?.Invoke(panelToMoveTo);
     }
 
     public void MoveToPreviousPanel() => MoveBy(-1);

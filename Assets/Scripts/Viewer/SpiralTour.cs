@@ -1,5 +1,4 @@
 using System.Collections.Generic;
-using System.Text.RegularExpressions;
 using UnityEngine;
 
 public sealed class SpiralTour : MonoBehaviour
@@ -14,11 +13,6 @@ public sealed class SpiralTour : MonoBehaviour
     private float domePanelOpenTime;
     private bool domePanelOpened;
 
-    private static readonly string[] TourPrefixes =
-    {
-        "Ch", "Je", "Bu", "Hi", "Ta", "In", "Mu", "Ea", "Do"
-    };
-
     [Header("Tour Movement")]
 
     [SerializeField] private float moveSpeed = 3f;
@@ -32,16 +26,14 @@ public sealed class SpiralTour : MonoBehaviour
     private bool viewerControllerActive = true;
     private bool isPlaying = true;
 
-    [Header("Targets Collected at Tour Start")]
-    [SerializeField] private List<GameObject> targetPositions = new List<GameObject>();
-    [SerializeField] private List<GameObject> targetRotations = new List<GameObject>();
+    [Tooltip("Optional ordered stops. An empty list uses the exhibit's tagged waypoints.")]
+    [SerializeField] private TourWaypoint[] customRoute = System.Array.Empty<TourWaypoint>();
+    private readonly List<TourWaypoint> route = new List<TourWaypoint>();
 
     [Header("Spawn Point")]
     [SerializeField] private Transform christiansSpawnPoint;
 
-    private const string targetTagViewingPoint = "ViewingPoint";
     private const string targetTagPausePoint = "PausePoint";
-    private const string targetTagScreen = "Display";
 
     private int currentTargetIndex;
     private float currentTime;
@@ -54,38 +46,20 @@ public sealed class SpiralTour : MonoBehaviour
     public void InitializeScript()
     {
         ClearDomeVisit();
-        // Clear previous targets when starting a different tour.
-        targetPositions.Clear();
-        targetRotations.Clear();
-
+        route.Clear();
         currentTargetIndex = 0;
         currentTime = 0f;
         isPlaying = true;
-
         SetSpawnLocation();
 
-        CollectObjectsWithTag(targetTagViewingPoint, targetPositions);
-        CollectObjectsWithTag(targetTagPausePoint, targetPositions);
-        CollectObjectsWithTag(targetTagScreen, targetRotations);
-
-        SortLists(targetPositions, targetRotations);
-
-        if (targetPositions.Count == 0)
+        if (customRoute.Length == 0) ExhibitRoute.Collect(route);
+        else
         {
-            Debug.LogWarning("No tour locations were found.", this);
+            foreach (var stop in customRoute)
+                if (stop.position != null) route.Add(stop);
         }
-
-        if (targetPositions.Count != targetRotations.Count)
-        {
-            Debug.LogWarning(
-                "Tour position and rotation lists have different counts. " +
-                "Locations without a matching Display will keep their rotation.",
-                this
-            );
-        }
+        if (route.Count == 0) Debug.LogWarning("No tour locations were found.", this);
     }
-
-    // ---------- PLAYBACK BUTTONS ---------- //
 
     public void PreviousLocation() => MoveBy(-1);
 
@@ -93,7 +67,7 @@ public sealed class SpiralTour : MonoBehaviour
 
     private void MoveBy(int step)
     {
-        int count = targetPositions.Count;
+        int count = route.Count;
         if (count == 0) return;
 
         int currentIndex = Mathf.Min(currentTargetIndex, count - 1);
@@ -105,7 +79,7 @@ public sealed class SpiralTour : MonoBehaviour
         currentTargetIndex = index;
         currentTime = 0f;
 
-        GameObject target = targetPositions[index];
+        GameObject target = route[index].position;
         if (target == null || target.transform != domeWaypoint)
             ClearDomeVisit();
 
@@ -124,8 +98,6 @@ public sealed class SpiralTour : MonoBehaviour
         }
     }
 
-    // ---------- TARGET COLLECTION ---------- //
-
     private void SetSpawnLocation()
     {
         if (christiansSpawnPoint == null)
@@ -136,85 +108,6 @@ public sealed class SpiralTour : MonoBehaviour
 
         transform.position = christiansSpawnPoint.position;
     }
-
-    private void CollectObjectsWithTag(
-        string targetTag,
-        List<GameObject> targetList)
-    {
-        foreach (GameObject target in GameObject.FindGameObjectsWithTag(targetTag))
-        {
-            if (GetPrefixOrder(target.name) < TourPrefixes.Length)
-            {
-                targetList.Add(target);
-            }
-        }
-    }
-
-    private static void SortLists(
-        List<GameObject> positions,
-        List<GameObject> rotations)
-    {
-        positions.Sort((a, b) => CompareNames(a.name, b.name));
-        rotations.Sort((a, b) => CompareNames(a.name, b.name));
-    }
-
-    private static int GetPrefixOrder(string objectName)
-    {
-        for (int index = 0; index < TourPrefixes.Length; index++)
-        {
-            if (objectName.StartsWith(TourPrefixes[index], System.StringComparison.Ordinal))
-            {
-                return index;
-            }
-        }
-
-        return TourPrefixes.Length;
-    }
-
-    private static int CompareNames(string name1, string name2)
-    {
-        int prefixOrder = GetPrefixOrder(name1).CompareTo(GetPrefixOrder(name2));
-        if (prefixOrder != 0)
-        {
-            return prefixOrder;
-        }
-
-        string pattern =
-            @"([a-zA-Z]{2})([a-zA-Z]{2})(\d{2})([a-zA-Z]+)(-)(\d+)";
-
-        Match match1 = Regex.Match(name1, pattern);
-        Match match2 = Regex.Match(name2, pattern);
-
-        if (match1.Success && match2.Success)
-        {
-            int number1 = int.Parse(match1.Groups[3].Value);
-            int number2 = int.Parse(match2.Groups[3].Value);
-
-            int result = number2.CompareTo(number1);
-
-            if (result == 0)
-            {
-                result = string.Compare(
-                    match1.Groups[4].Value,
-                    match2.Groups[4].Value
-                );
-
-                if (result == 0)
-                {
-                    int order1 = int.Parse(match1.Groups[6].Value);
-                    int order2 = int.Parse(match2.Groups[6].Value);
-
-                    result = order1.CompareTo(order2);
-                }
-            }
-
-            return result;
-        }
-
-        return string.Compare(name1, name2);
-    }
-
-    // ---------- MOVEMENT AND CAMERA ---------- //
 
     private void FixedUpdate()
     {
@@ -228,12 +121,12 @@ public sealed class SpiralTour : MonoBehaviour
         rotation = transform.rotation;
 
         if (currentTargetIndex < 0 ||
-            currentTargetIndex >= targetRotations.Count)
+            currentTargetIndex >= route.Count)
         {
             return false;
         }
 
-        GameObject target = targetRotations[currentTargetIndex];
+        GameObject target = route[currentTargetIndex].lookTarget;
         if (target == null) return false;
 
         Vector3 direction = target.transform.position - transform.position;
@@ -252,13 +145,13 @@ public sealed class SpiralTour : MonoBehaviour
 
     private void MoveAndRotateTowardsTargets()
     {
-        if (currentTargetIndex >= targetPositions.Count)
+        if (currentTargetIndex >= route.Count)
         {
             isPlaying = false;
             return;
         }
 
-        GameObject target = targetPositions[currentTargetIndex];
+        GameObject target = route[currentTargetIndex].position;
 
         if (target == null)
         {
@@ -323,7 +216,7 @@ public sealed class SpiralTour : MonoBehaviour
         currentTargetIndex++;
         currentTime = 0f;
 
-        if (currentTargetIndex >= targetPositions.Count)
+        if (currentTargetIndex >= route.Count)
         {
             isPlaying = false;
             return;

@@ -1,9 +1,3 @@
-/*
-*   Name: DomeWallController.cs
-*   Description: This script manages the dome wall informaiton that displays
-*                when the hotspot button is clicked during self guided tours
-*/
-
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -29,15 +23,12 @@ public class DomeWallController : MonoBehaviour
         currentDomeImage.sprite = null;
         currentDomeTitleText.text = "";
 
-        DomeWallState state = DomeWallChanger.CurrentDomeWallState;
-        if (state == DomeWallState.Religion || state == DomeWallState.Art)
-            bulletIcon.gameObject.SetActive(state == DomeWallState.Religion);
-
-        if (!hotSpotObject.TryGetComponent(out DomeWall domeWall))
-            return;
-
-        selectedDomeWall = domeWall;
-        ShowWall(domeWall, state);
+        selectedDomeWall = null;
+        bulletIcon.gameObject.SetActive(false);
+        if (hotSpotObject == null || !hotSpotObject.TryGetComponent(out selectedDomeWall)) return;
+        var state = selectedDomeWall.Mode;
+        bulletIcon.gameObject.SetActive(state == DomeWallState.Religion);
+        ShowWall(selectedDomeWall, state);
     }
 
     private void ShowWall(DomeWall wall, DomeWallState state)

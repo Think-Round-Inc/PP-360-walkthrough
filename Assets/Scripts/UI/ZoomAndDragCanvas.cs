@@ -1,10 +1,6 @@
-/*
-*   Name: ZoomAndDragCanvas.cs
-*   Description: this script is reponsible for the drag and zoom configuration and settings.
-*/
-
 using UnityEngine;
 
+[RequireComponent(typeof(RectTransform))]
 public sealed class ZoomAndDragCanvas : MonoBehaviour
 {
     public enum MouseButton { Left, Right, Middle }
@@ -16,11 +12,16 @@ public sealed class ZoomAndDragCanvas : MonoBehaviour
     public float dragSpeed = 1f;
 
     private RectTransform canvasRectTransform;
-    private Vector3 lastMousePosition;
+    private Vector2 lastMousePosition;
+    private RectTransform dragSpace;
+    private Canvas canvas;
+    private bool dragging;
 
     private void Start()
     {
         canvasRectTransform = GetComponent<RectTransform>();
+        dragSpace = transform.parent as RectTransform;
+        canvas = GetComponentInParent<Canvas>()?.rootCanvas;
     }
 
     private void Update()
@@ -40,15 +41,24 @@ public sealed class ZoomAndDragCanvas : MonoBehaviour
 
     private void UpdateDrag()
     {
-        if (Input.GetMouseButtonDown((int)dragButton))
+        if (!Input.GetMouseButton((int)dragButton) || dragSpace == null)
         {
-            lastMousePosition = Input.mousePosition;
+            dragging = false;
+            return;
         }
-        else if (Input.GetMouseButton((int)dragButton))
-        {
-            Vector3 deltaMouse = Input.mousePosition - lastMousePosition;
-            canvasRectTransform.anchoredPosition += (Vector2)deltaMouse * dragSpeed;
-            lastMousePosition = Input.mousePosition;
-        }
+        var camera = canvas != null && canvas.renderMode != RenderMode.ScreenSpaceOverlay ? canvas.worldCamera : null;
+        if (!RectTransformUtility.ScreenPointToLocalPointInRectangle(dragSpace, Input.mousePosition, camera, out var point))
+            return;
+        if (dragging && !Input.GetMouseButtonDown((int)dragButton))
+            canvasRectTransform.anchoredPosition += (point - lastMousePosition) * dragSpeed;
+        lastMousePosition = point;
+        dragging = true;
+    }
+
+    private void OnDisable() => dragging = false;
+    private void OnValidate()
+    {
+        minZoom = Mathf.Max(0.01f, minZoom);
+        maxZoom = Mathf.Max(minZoom, maxZoom);
     }
 }

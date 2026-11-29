@@ -3,62 +3,59 @@ using UnityEditor;
 #endif
 using UnityEngine;
 
-[System.Serializable]
+[DefaultExecutionOrder(-50)]
 public sealed class PaintingDataSetter : MonoBehaviour
 {
-    [SerializeField, Tooltip("When TRUE, each change will update all data to all paintings while in the Editor, or else use button on bottom of script to set data to paintings when done.")]
-    bool setAllDataWhenAValueChanges;
+#if UNITY_EDITOR
+    [SerializeField, Tooltip("Apply catalog edits to screens automatically in the Editor.")]
+    private bool setAllDataWhenAValueChanges;
+#endif
     [SerializeField] PaintingDataHolder[] paintingData;
     [SerializeField] GameObject[] screens;
     [SerializeField] Color paintingTextureColor;
     [SerializeField] Sprite missingPaintingTexture;
 
-    private void Start()
-    {
-        SetPaintingData();
-    }
+    private void Start() => ApplyCatalog();
 
-    /// sets painting data from entered info to individual paintings in scene
     [ContextMenu(nameof(SetPaintingData))]
-    public void SetPaintingData()
+    public void SetPaintingData() => ApplyCatalog();
+
+    private void ApplyCatalog()
     {
-        for (int i = 0; i < paintingData.Length; i++)
+        if (screens == null || paintingData == null) return;
+        for (int i = 0; i < screens.Length; i++)
         {
-            if (i >= screens.Length) return;
-            if (paintingData[i] != null && paintingData[i].paintingImage != null && screens[i] != null)
+            if (screens[i] == null || !screens[i].TryGetComponent(out PaintingData screen)) continue;
+            var entry = i < paintingData.Length ? paintingData[i] : null;
+            bool hasImage = entry?.paintingImage != null;
+            bool hasPainting = hasImage && !string.IsNullOrWhiteSpace(entry.paintingName);
+            var target = screen.paintingData ?? (screen.paintingData = new PaintingDataHolder());
+            target.paintingImage = hasPainting ? entry.paintingImage :
+                hasImage ? (missingPaintingTexture != null ? missingPaintingTexture : entry.paintingImage) : null;
+            target.paintingTextureColor = paintingTextureColor;
+            target.paintingName = hasPainting ? entry.paintingName : string.Empty;
+            target.paintingClip = hasPainting ? entry.paintingClip : null;
+            target.audioCaptions = hasPainting ? entry.audioCaptions : string.Empty;
+#if UNITY_EDITOR
+            if (!Application.isPlaying)
             {
-                if (screens[i].TryGetComponent(out PaintingData data))
-                {
-                    data.paintingData.paintingImage = paintingData[i].paintingImage;
-                    if (paintingData[i].paintingName != string.Empty)
-                    {
-                        data.paintingData.paintingTextureColor = paintingTextureColor;
-                        data.paintingData.paintingName = paintingData[i].paintingName;
-                        data.paintingData.paintingClip = paintingData[i].paintingClip;
-                        data.paintingData.audioCaptions = paintingData[i].audioCaptions;
-                    }
-                    else
-                    {
-                        if (missingPaintingTexture != null)
-                            data.paintingData.paintingImage = missingPaintingTexture;
-                        data.paintingData.paintingName = string.Empty;
-                        data.paintingData.paintingTextureColor = paintingTextureColor;
-                    }
-#if UNITY_EDITOR
-                    EditorUtility.SetDirty(screens[i]);
-#endif
-                }
+                EditorUtility.SetDirty(screen);
+                PrefabUtility.RecordPrefabInstancePropertyModifications(screen);
             }
-        }
-#if UNITY_EDITOR
-        AssetDatabase.SaveAssets();
-        AssetDatabase.Refresh();
 #endif
+        }
     }
 
+#if UNITY_EDITOR
     private void OnValidate()
     {
-        if (setAllDataWhenAValueChanges) { SetPaintingData(); }
+        EditorApplication.delayCall -= ApplyInspectorChanges;
+        if (setAllDataWhenAValueChanges) EditorApplication.delayCall += ApplyInspectorChanges;
     }
-}
 
+    private void ApplyInspectorChanges()
+    {
+        if (this != null && !Application.isPlaying && setAllDataWhenAValueChanges) ApplyCatalog();
+    }
+#endif
+}

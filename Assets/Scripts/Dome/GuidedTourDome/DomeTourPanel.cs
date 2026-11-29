@@ -1,8 +1,3 @@
-/*
-*   Name: DomeTourPanel.cs
-*   Description: Populates the DomeTourPanel in the guided tour.
-*/
-
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
@@ -22,28 +17,14 @@ public sealed class DomeTourPanel : MonoBehaviour
     private List<DomeTourManager.TourSlide> slides;
     private int currentSlideIndex;
     private bool tourRunning;
-    private bool openingForVisit;
-
     public bool SlideshowComplete { get; private set; }
 
-    internal void OpenOnEnable()
+    private void OnEnable()
     {
-        if (!openingForVisit) { Open(); }
+        if (!tourRunning) Open();
     }
 
-    internal void OpenForVisit(GameObject visitPanel)
-    {
-        openingForVisit = true;
-        try
-        {
-            Open();
-            visitPanel.SetActive(true);
-        }
-        finally
-        {
-            openingForVisit = false;
-        }
-    }
+    private void OnDisable() => tourRunning = false;
 
     public void Open()
     {

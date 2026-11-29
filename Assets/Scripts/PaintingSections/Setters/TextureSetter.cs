@@ -2,20 +2,29 @@ using UnityEngine;
 
 public sealed class TextureSetter : MonoBehaviour
 {
-    [SerializeField] GameObject[] objects;
-    [SerializeField] Texture2D[] textures;
-    [SerializeField] Color textureMaterialColor = Color.white;
-
-    private void Start() => SetPathColors();
-
-    public void SetPathColors()
+    [System.Serializable]
+    private struct Assignment
     {
-        for (int i = 0; i < objects.Length; i++)
-            if (i < textures.Length)
-                if (objects[i].TryGetComponent(out Renderer renderer) && textures[i] != null)
-                {
-                    renderer.material.color = textureMaterialColor;
-                    renderer.material.SetTexture("_MainTex", textures[i]);
-                }
+        public GameObject target;
+        public Texture2D texture;
+    }
+
+    [SerializeField] private Assignment[] assignments = System.Array.Empty<Assignment>();
+    [SerializeField] private Color textureMaterialColor = Color.white;
+
+    private void Start() => Apply();
+
+    public void SetPathColors() => Apply();
+
+    private void Apply()
+    {
+        foreach (var assignment in assignments)
+        {
+            if (assignment.target == null || !assignment.target.TryGetComponent(out Renderer renderer)) continue;
+            if (assignment.texture == null) continue;
+            var material = renderer.material;
+            material.color = textureMaterialColor;
+            material.mainTexture = assignment.texture;
+        }
     }
 }

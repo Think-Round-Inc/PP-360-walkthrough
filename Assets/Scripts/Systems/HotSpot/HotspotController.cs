@@ -1,8 +1,3 @@
-/*  Name: HotspotController.cs
-*  Description: Finds the nearest hotspot in range, positions the icon, tints it (if visited),
-*               dispatches the selected hotspot's click event and updates the plainting's title             
-*/
-
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -50,42 +45,29 @@ public sealed class HotspotController : MonoBehaviour
         HideHotspotIcon();
     }
 
-    /// Method to set the painting data information to the infoText
-    /// <param name="screen">screen that the painting is shown on</param>
-   public void SetPaintingNameAndInfoToInfoText(GameObject screen)
+    public void SetPaintingNameAndInfoToInfoText(GameObject screen)
     {
         if (infoText == null || screen == null) return;
 
-        infoText.text = "";
-
-        if (screen.TryGetComponent(out PaintingData data) &&
-            data.paintingData != null)
-        {
-            infoText.enableAutoSizing = true;
-            infoText.text = data.paintingData.paintingName;
-        }
+        string title = screen.TryGetComponent(out PaintingData data) ? data.paintingData?.paintingName : null;
+        infoText.enableAutoSizing = true;
+        infoText.text = title ?? string.Empty;
     }
 
-    /// Clears infoText
-    public void ClearInfoPanelText() => infoText.text = string.Empty;
+    public void ClearInfoPanelText()
+    {
+        if (infoText != null) infoText.text = string.Empty;
+    }
 
-    /// Returns closest hotspot GameObject
-    /// <returns>closest hotspot GameObject</returns>
     public GameObject GetClosestHotspotGameObject() => closestHotspot;
 
-    /// Triggers the current hotspots clicked events
     public void HotSpotClickedEventTriggered()
     {
         if (closestHotspot == null) return;
 
-        // Keep the existing painting setup events.
+        if (!closestHotspot.TryGetComponent<PaintingData>(out _)) ClearInfoPanelText();
         if (closestHotspot.TryGetComponent(out HotSpot hotSpot))
-        {
             hotSpot.onClickedHotspot?.Invoke(closestHotspot);
-        }
-
-        // Update the title above the zoomed painting.
-        SetPaintingNameAndInfoToInfoText(closestHotspot);
     }
 
     // Project the icon using the camera pose for this frame.
@@ -119,7 +101,7 @@ public sealed class HotspotController : MonoBehaviour
         GameObject nearest = null;
         foreach (var hotspot in hotSpots)
         {
-            if (hotspot == null) continue;
+            if (hotspot == null || !hotspot.isActiveAndEnabled) continue;
             Vector3 point = hotspot.transform.position + hotspot.hotspotIconOffset;
             float radius = point.y > distanceAbovePlayer ? maxDistanceFromHotspotAbovePlayer : maxDistanceFromHotspot;
             float dx = point.x - viewerPosition.x;
@@ -135,10 +117,8 @@ public sealed class HotspotController : MonoBehaviour
         return nearest;
     }
 
-    /// Sets hotspot icon GameObject inactive
     public void HideHotspotIcon() => hotspotIcon.SetActive(false);
 
-    /// Sets the hotspot as seen by viewer
     public void SetHotspotAsSeen()
     {
         if (closestHotspot == null) return;
@@ -147,8 +127,6 @@ public sealed class HotspotController : MonoBehaviour
             hotspot.hasSeenBefore = true;
     }
 
-    /// Moves the hotspot icon to hotspot location
-    /// <param name="targetHotspot">Hotspot target GameObject</param>
     public void MoveIconToHotspot(GameObject targetHotspot)
     {
         if (hotspotIcon == null || targetHotspot == null) return;
@@ -165,7 +143,5 @@ public sealed class HotspotController : MonoBehaviour
         }
     }
 
-    /// Used for debugging, can be added to event list for a custom message to fire
-    /// <param name="message">Message to print to the console</param>
     public void PrintMessage(string message) => print($"{message}");
 }

@@ -1,10 +1,3 @@
-/*
-*   Name: DomeWallChanger.cs
-*   Description: This script toggles the Dome from Art to Relgion and
-                iterates through the dome images, displaying them over time.
-                Unlike DomeWall, this script handles ALL domewalls, not just one.
-*/
-
 using System.Collections;
 using UnityEngine;
 
@@ -12,7 +5,7 @@ public enum DomeWallState { Art, Religion, Off }
 
 public sealed class DomeWallChanger : MonoBehaviour
 {
-    public static DomeWallState CurrentDomeWallState = DomeWallState.Art;
+    public DomeWallState Mode => currentDomeWallState;
     [SerializeField] DomeWallState currentDomeWallState = DomeWallState.Art;
     [SerializeField] bool isActive = true;
     [Header("Wall Timing")]
@@ -28,27 +21,33 @@ public sealed class DomeWallChanger : MonoBehaviour
     private float currentTime;
     private bool wasCycling;
 
+    private void Awake()
+    {
+        BindWalls(faithWalls);
+        BindWalls(faunaWalls);
+        BindWalls(infoWalls);
+    }
+
+    private void BindWalls(DomeWall[] walls)
+    {
+        if (walls == null) return;
+        foreach (var wall in walls)
+            if (wall != null) wall.SetChanger(this);
+    }
+
     private void Start()
     {
         currentTime = Mathf.Max(1, timeToChangeWalls);
     }
 
-    // changes the current dome wal images to art type
-    public void SetCurrentWallStateToArt()
-    {
-        StopAllCoroutines();
-        currentDomeWallState = DomeWallState.Art;
-        CurrentDomeWallState = currentDomeWallState;
-        currentTime = 0;
-    }
+    public void SetCurrentWallStateToArt() => SelectMode(DomeWallState.Art);
+    public void SetCurrentWallStateToReligion() => SelectMode(DomeWallState.Religion);
 
-    /// changes the current dome wal images to religion type
-    public void SetCurrentWallStateToReligion()
+    private void SelectMode(DomeWallState mode)
     {
         StopAllCoroutines();
-        currentDomeWallState = DomeWallState.Religion;
-        CurrentDomeWallState = currentDomeWallState;
-        currentTime = 0;
+        currentDomeWallState = mode;
+        currentTime = 0f;
     }
 
     // sets the walls actively changing or not (pause/unpause)
@@ -57,7 +56,7 @@ public sealed class DomeWallChanger : MonoBehaviour
 
     private void Update()
     {
-        if (!isActive || CurrentDomeWallState == DomeWallState.Off)
+        if (!isActive || Mode == DomeWallState.Off)
         {
             if (wasCycling) StopAllCoroutines();
             wasCycling = false;
@@ -87,15 +86,9 @@ public sealed class DomeWallChanger : MonoBehaviour
         }
     }
 
-    // makes sure static field is updated when currentDomeWallState changes in the inspector
-    private void OnValidate() => CurrentDomeWallState = currentDomeWallState;
-
     public void DomeWallOff()
     {
-        StopAllCoroutines();
-        currentDomeWallState = DomeWallState.Off;
-        CurrentDomeWallState = currentDomeWallState;
-
+        SelectMode(DomeWallState.Off);
         ClearWallImages(faithWalls);
         ClearWallImages(faunaWalls);
         ClearWallImages(infoWalls);

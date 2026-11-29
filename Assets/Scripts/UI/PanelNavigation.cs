@@ -1,8 +1,3 @@
-/*
-*   Name: PanelNavigation.cs
-*   Description: This script is responsible for openning/closing panels
-*/
-
 using UnityEngine;
 
 public class PanelNavigation : MonoBehaviour
@@ -22,8 +17,27 @@ public class PanelNavigation : MonoBehaviour
     [SerializeField] private GameObject settingsPanel;
     [SerializeField] private GameObject panelClickSensor;
 
-    public bool SpiralTourActive { get; private set; }
-    public bool SelfGuidedTourActive { get; private set; }
+    [Header("Hotspot Panels")]
+    [SerializeField] private GameObject domePanel;
+    [SerializeField] private GameObject zoomablePaintingPanel;
+    [SerializeField] private GameObject earthPanel;
+
+    internal bool HotspotPanelOpen => IsVisible(domePanel) || IsVisible(earthPanel) || IsVisible(zoomablePaintingPanel);
+    private static bool IsVisible(GameObject panel) => panel != null && panel.activeInHierarchy;
+
+    internal void ResolveHotspotPanels()
+    {
+        bool domeOpen = domePanel != null && domePanel.activeSelf;
+        bool earthOpen = earthPanel != null && earthPanel.activeSelf;
+        if ((domeOpen || earthOpen) && zoomablePaintingPanel != null)
+            zoomablePaintingPanel.SetActive(false);
+        if (domeOpen && earthOpen) earthPanel.SetActive(false);
+    }
+
+    private enum TourMode { Greeting, Spiral, SelfGuided }
+    private TourMode mode;
+    public bool SpiralTourActive => mode == TourMode.Spiral;
+    public bool SelfGuidedTourActive => mode == TourMode.SelfGuided;
     public event System.Action TourModeChanged;
 
     private Canvas menuCanvas;
@@ -33,14 +47,14 @@ public class PanelNavigation : MonoBehaviour
     {
         if (MenuUIPanel.TryGetComponent(out menuCanvas))
             menuSortingOrder = menuCanvas.sortingOrder;
-        SetTourMode(false, false);
+        SetTourMode(TourMode.Greeting);
     }
 
     private void Update()
     {
         if (Input.GetKeyDown(ExitKey))
         {
-            SetTourMode(false, false);
+            SetTourMode(TourMode.Greeting);
             tour.SetViewerControlsActive(true);
             tour.ResetDomeVisit();
             if (settingsPanel != null) settingsPanel.SetActive(false);
@@ -49,13 +63,14 @@ public class PanelNavigation : MonoBehaviour
         }
     }
 
-    public void StartSpiralTour() => SetTourMode(true, false);
-    public void StartSelfGuidedTour() => SetTourMode(false, true);
+    public void StartSpiralTour() => SetTourMode(TourMode.Spiral);
+    public void StartSelfGuidedTour() => SetTourMode(TourMode.SelfGuided);
 
-    private void SetTourMode(bool spiral, bool selfGuided)
+    private void SetTourMode(TourMode selection)
     {
-        SpiralTourActive = spiral;
-        SelfGuidedTourActive = selfGuided;
+        mode = selection;
+        bool spiral = SpiralTourActive;
+        bool selfGuided = SelfGuidedTourActive;
         ControlPanel.SetActive(spiral);
         if (spiral) OpenMenuUI();
         if (menuCanvas != null)

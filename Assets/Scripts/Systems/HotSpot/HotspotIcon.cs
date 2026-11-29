@@ -1,8 +1,3 @@
-/*
-*   Name: HotSpotIcon.cs
-*   Description: this script determines what panel type to open onClick
-*/
-
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.EventSystems;
@@ -16,37 +11,14 @@ public class HotspotIcon : MonoBehaviour,
     public UnityEvent onPointerEnter;
     public UnityEvent onPointerExit;
 
-    [Header("Panels")]
-    [SerializeField] private GameObject domePanel;
-    [SerializeField] private GameObject zoomablePaintingPanel;
-    [SerializeField] private GameObject earthPanel;
+    [SerializeField] private PanelNavigation navigation;
 
     public void OnPointerClick(PointerEventData eventData)
     {
-        if (eventData.button != PointerEventData.InputButton.Left ||
-            (domePanel != null && domePanel.activeInHierarchy) ||
-            (earthPanel != null && earthPanel.activeInHierarchy) ||
-            (zoomablePaintingPanel != null && zoomablePaintingPanel.activeInHierarchy))
-            return;
-
+        if (eventData.button != PointerEventData.InputButton.Left) return;
+        if (navigation != null && navigation.HotspotPanelOpen) return;
         onPointerClicked?.Invoke();
-
-        if (domePanel != null && domePanel.activeSelf)
-        {
-            if (zoomablePaintingPanel != null)
-                zoomablePaintingPanel.SetActive(false);
-
-            if (earthPanel != null)
-                earthPanel.SetActive(false);
-        }
-        else if (earthPanel != null && earthPanel.activeSelf)
-        {
-            if (zoomablePaintingPanel != null)
-                zoomablePaintingPanel.SetActive(false);
-
-            if (domePanel != null)
-                domePanel.SetActive(false);
-        }
+        if (navigation != null) navigation.ResolveHotspotPanels();
     }
 
     public void OnPointerEnter(PointerEventData eventData)

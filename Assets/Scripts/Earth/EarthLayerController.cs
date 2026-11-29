@@ -1,8 +1,3 @@
-/*
-*   Name: EarthLayerController.cs
-*   Description: This script is responsible for toggling the Earth Layers
-*/
-
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -11,39 +6,32 @@ public class EarthLayerController : MonoBehaviour
     [SerializeField] Toggle[] toggles = new Toggle[4];
     [SerializeField] Image[] images;
     [SerializeField] CanvasRenderer layerPanelParent;
-    [SerializeField] string layerPanelName;
+    [SerializeField] EarthViewPanel layersPanel;
 
     public void UpdateSprites()
     {
         int toggleState = 0;
 
-        if (toggles[0].isOn) toggleState += 1;
-        if (toggles[1].isOn) toggleState += 2;
-        if (toggles[2].isOn) toggleState += 4;
-        if (toggles[3].isOn) toggleState += 8;
+        for (int bit = 0; bit < Mathf.Min(4, toggles.Length); bit++)
+        {
+            if (toggles[bit] != null && toggles[bit].isOn) toggleState |= 1 << bit;
+        }
 
         for (int i = 0; i < images.Length; i++)
-            images[i].gameObject.SetActive(i == toggleState);
+            if (images[i] != null) images[i].gameObject.SetActive(i == toggleState);
     }
 
     public void CheckIfPanelIsLayers(EarthViewPanel panel)
     {
-        if (panel.panelName == layerPanelName)
-        {
-            layerPanelParent.gameObject.SetActive(true);
-        }
-        else
-            layerPanelParent.gameObject.SetActive(false);
+        if (layerPanelParent != null)
+            layerPanelParent.gameObject.SetActive(panel != null && panel == layersPanel);
     }
 
     public void SingleLayerSelect(int togglePressed)
     {
         for (int i = 0; i < toggles.Length; i++)
         {
-            if (i == togglePressed)
-                toggles[i].isOn = true;
-            else
-                toggles[i].isOn = false;
+            if (toggles[i] != null) toggles[i].isOn = i == togglePressed;
         }
         UpdateSprites();
     }
@@ -52,8 +40,9 @@ public class EarthLayerController : MonoBehaviour
     {
         for (int i = 0; i < toggles.Length; i++)
         {
+            if (toggles[i] == null) continue;
             toggles[i].isOn = false;
-            toggles[i].targetGraphic.enabled = false;
+            if (toggles[i].targetGraphic != null) toggles[i].targetGraphic.enabled = false;
         }
         UpdateSprites();
     }

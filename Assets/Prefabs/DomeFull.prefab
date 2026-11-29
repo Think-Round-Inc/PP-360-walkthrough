@@ -165,43 +165,39 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   artGroup:
-    groupSprites:
-    - {fileID: 21300000, guid: 3d796558568ea4b47bcbe325117e6440, type: 3}
-    - {fileID: 21300000, guid: eae884e0985cd3c49ba955732d2745f6, type: 3}
-    - {fileID: 21300000, guid: 64f8a364c2751bc46a468405eb657a0f, type: 3}
-    groupTitles:
-    - Kolo-Kondoa Rock Painting
-    - Power Figure
-    - "B\xF2g\xF2lanfini"
-    groupInfo:
-    - "Group:  Sandawe people\r\n\nContinent: Africa\r\n\nArtist: Ancestors of the\n   
-      Sandawe people\r\nYear: 19,000-30,000 \n    years ago\r\nMedium: Painting on
-      rock\r\n\nLocation: Tanzania\r\n"
-    - "Group: Kongo people\r\n\nContinent: Africa\r\n\nArtist: Kongo artist\r\n\nYear: 
-      19th Century  \r\n\nMedium: Wood and mixed \n    media\r\nLocation: Republic
-      of the\n    Kongo"
-    - "Group: Mali Culture\r\n\nContinent: Africa\r\n\nArtist: woven by Mali men,
-      \n    dyed by Mali women \nYear: 12th century   \r\n\nMedium: Mud painted cloth\r\n\nLocation:
-      San, Mali\r"
+    artwork:
+    - image: {fileID: 21300000, guid: 3d796558568ea4b47bcbe325117e6440, type: 3}
+      title: "Kolo-Kondoa Rock Painting"
+      description: "Group:  Sandawe people\r\n\nContinent: Africa\r\n\nArtist: Ancestors of the\n Sandawe people\r\nYear: 19,000-30,000 \n    years ago\r\nMedium: Painting on rock\r\n\nLocation: Tanzania\r\n"
+      summary: ""
+      tourSection: "Africa"
+    - image: {fileID: 21300000, guid: eae884e0985cd3c49ba955732d2745f6, type: 3}
+      title: "Power Figure"
+      description: "Group: Kongo people\r\n\nContinent: Africa\r\n\nArtist: Kongo artist\r\n\nYear: 19th Century  \r\n\nMedium: Wood and mixed \n    media\r\nLocation: Republic of the\n    Kongo"
+      summary: ""
+      tourSection: "Africa"
+    - image: {fileID: 21300000, guid: 64f8a364c2751bc46a468405eb657a0f, type: 3}
+      title: "Bògòlanfini"
+      description: "Group: Mali Culture\r\n\nContinent: Africa\r\n\nArtist: woven by Mali men, \n    dyed by Mali women \nYear: 12th century   \r\n\nMedium: Mud painted cloth\r\n\nLocation: San, Mali\r"
+      summary: ""
+      tourSection: "Africa"
   religionGroup:
-    groupSprites:
-    - {fileID: 21300000, guid: c393dfcd2c4f8ff4898df95b2205d403, type: 3}
-    - {fileID: 21300000, guid: bdfd15462a5339542ac64572a21be75e, type: 3}
-    - {fileID: 21300000, guid: cdd283ec81304ac4782959dfcb33cf53, type: 3}
-    groupTitles:
-    - White Shaman Mural
-    - Thunderbird
-    - The Star Dreaming
-    groupInfo:
-    - "Group: Indigenous \r\n\nContinent: North America\r\n\nArtist: Hunter-gatherers\r\n\nYear: 
-      2500 BC - 500 AD\r\n\nMedium: Cliff walls \r\n\nLocation: Lower Pecos \n   
-      Canyonlands\r"
-    - "Group: Indigenous \r\n\nContinent: North America\r\n\nArtist: Johnny Kit Elswa\r\n\nYear:
-      1883 AD\r\n\nMedium: Painting\r\n\nSource: N/A\r\n\nLocation: Pacific North
-      \n    Western Mountains, US\r"
-    - "Group: Aboriginal \r\n\nContinent: Australia\r\n\nArtist: David Wroth\r\n\nYear:
-      2015 AD\r\n\nMedium: Painting\r\n\nSource: The Dreaming myth\r\n\nLocation:
-      Japingka Gallery\r"
+    artwork:
+    - image: {fileID: 21300000, guid: c393dfcd2c4f8ff4898df95b2205d403, type: 3}
+      title: "White Shaman Mural"
+      description: "Group: Indigenous \r\n\nContinent: North America\r\n\nArtist: Hunter-gatherers\r\n\nYear: 2500 BC - 500 AD\r\n\nMedium: Cliff walls \r\n\nLocation: Lower Pecos \n Canyonlands\r"
+      summary: ""
+      tourSection: "Indigenous"
+    - image: {fileID: 21300000, guid: bdfd15462a5339542ac64572a21be75e, type: 3}
+      title: "Thunderbird"
+      description: "Group: Indigenous \r\n\nContinent: North America\r\n\nArtist: Johnny Kit Elswa\r\n\nYear: 1883 AD\r\n\nMedium: Painting\r\n\nSource: N/A\r\n\nLocation: Pacific North \n    Western Mountains, US\r"
+      summary: ""
+      tourSection: "Indigenous"
+    - image: {fileID: 21300000, guid: cdd283ec81304ac4782959dfcb33cf53, type: 3}
+      title: "The Star Dreaming"
+      description: "Group: Aboriginal \r\n\nContinent: Australia\r\n\nArtist: David Wroth\r\n\nYear: 2015 AD\r\n\nMedium: Painting\r\n\nSource: The Dreaming myth\r\n\nLocation: Japingka Gallery\r"
+      summary: ""
+      tourSection: "Aboriginal"
   onDomeWallSwitched:
     m_PersistentCalls:
       m_Calls: []
@@ -472,14 +468,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   artGroup:
-    groupSprites: []
-    groupTitles: []
-    groupInfo: []
+    artwork: []
   religionGroup:
-    groupSprites:
-    - {fileID: 21300000, guid: e96d47730ac065447871262c928d915a, type: 3}
-    groupTitles: []
-    groupInfo: []
+    artwork:
+    - image: {fileID: 21300000, guid: e96d47730ac065447871262c928d915a, type: 3}
+      title: ""
+      description: ""
+      summary: ""
+      tourSection: ""
   onDomeWallSwitched:
     m_PersistentCalls:
       m_Calls: []
@@ -580,13 +576,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   artGroup:
-    groupSprites: []
-    groupTitles: []
-    groupInfo: []
+    artwork: []
   religionGroup:
-    groupSprites: []
-    groupTitles: []
-    groupInfo: []
+    artwork: []
   onDomeWallSwitched:
     m_PersistentCalls:
       m_Calls: []
@@ -755,42 +747,39 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   artGroup:
-    groupSprites:
-    - {fileID: 21300000, guid: fa1f6d21f84cdbf489c17e226c05aeee, type: 3}
-    - {fileID: 21300000, guid: 5cf2cadf9fe24ce45b7b028e3d3ea92c, type: 3}
-    - {fileID: 21300000, guid: cfef74e55a49b464a92d9e74668567d5, type: 3}
-    groupTitles:
-    - The Enchanted Owl
-    - The Altar Piece
-    - "S\xE1mi Drum"
-    groupInfo:
-    - "Group: Inuit\r\n\nContinent: Antartica/Polar \n    Region\r\nArtist: Kenojuak
-      Ashevak\r\n\nYear: 1960 CE\r\n\nMedium: Stone cut on paper\r\n\nLocation: Ikirisaq,
-      Northwest \n    Territories, Nunavut Territory, \n    Canada\r"
-    - "Group: Swedish \r\n\nContinent: Antartica/Polar\n    Region\r\nArtist: Hilma
-      Af Klint\r\n\nYear: 1915 CE\r\n\nMedium: Painting\r\n\nLocation: Moderna Museet\r"
-    - "Group: Nordic\r\n\nContinent: Antartica/Polar \n    Region\r\nArtist: S\xE1mi
-      people \r\n\nYear: 1871 CE\r\n\nMedium: Unknown \r\n\nLocation: RiddoDuottarMuseat,
-      \n    Karasjok, Norway \r"
+    artwork:
+    - image: {fileID: 21300000, guid: fa1f6d21f84cdbf489c17e226c05aeee, type: 3}
+      title: "The Enchanted Owl"
+      description: "Group: Inuit\r\n\nContinent: Antartica/Polar \n    Region\r\nArtist: Kenojuak Ashevak\r\n\nYear: 1960 CE\r\n\nMedium: Stone cut on paper\r\n\nLocation: Ikirisaq, Northwest \n    Territories, Nunavut Territory, \n    Canada\r"
+      summary: ""
+      tourSection: "Antartica/Polar"
+    - image: {fileID: 21300000, guid: 5cf2cadf9fe24ce45b7b028e3d3ea92c, type: 3}
+      title: "The Altar Piece"
+      description: "Group: Swedish \r\n\nContinent: Antartica/Polar\n    Region\r\nArtist: Hilma Af Klint\r\n\nYear: 1915 CE\r\n\nMedium: Painting\r\n\nLocation: Moderna Museet\r"
+      summary: ""
+      tourSection: "Antartica/Polar"
+    - image: {fileID: 21300000, guid: cfef74e55a49b464a92d9e74668567d5, type: 3}
+      title: "Sámi Drum"
+      description: "Group: Nordic\r\n\nContinent: Antartica/Polar \n    Region\r\nArtist: Sámi people \r\n\nYear: 1871 CE\r\n\nMedium: Unknown \r\n\nLocation: RiddoDuottarMuseat, \n    Karasjok, Norway \r"
+      summary: ""
+      tourSection: "Antartica/Polar"
   religionGroup:
-    groupSprites:
-    - {fileID: 21300000, guid: eef72bc6f9f934c44884d3e5658c065a, type: 3}
-    - {fileID: 21300000, guid: 254d6684aca566a4892d3e96a473f45d, type: 3}
-    - {fileID: 21300000, guid: db162aed7b6dc66478875b633ed45381, type: 3}
-    groupTitles:
-    - Three Pure Ones
-    - The Eight Immortals
-    - Jade Emperor
-    groupInfo:
-    - "Group: Daoism\r\n\nContinent: Asia\r\n\nArtist: Unknown\r\n\nYear: Before
-      1922 AD\r\n\nMedium: Illustration\r\n\nSource: Myths and Legends \n    of China\r\nLocation:
-      Unknown\r"
-    - "Group: Daoism\r\n\nContinent: Asia\r\n\nArtist: Unidentified Painter\r\n\nYear:
-      17th Century\r\n\nMedium: Scroll, Ink, Silk\r\n\nSource: Met Museum\r\n\nLocation:
-      Japan\r"
-    - "Group: Confucianism/Daoism\r\n\nContinent: Asia\r\n\nArtist: Anonymous\r\n\nYear:
-      16th Century\r\n\nMedium: Ink, Color, Gold \non Silk\r\nSource: Museum of Fine
-      \nArts\r\nLocation: Ming Dynasty, \nChina\r"
+    artwork:
+    - image: {fileID: 21300000, guid: eef72bc6f9f934c44884d3e5658c065a, type: 3}
+      title: "Three Pure Ones"
+      description: "Group: Daoism\r\n\nContinent: Asia\r\n\nArtist: Unknown\r\n\nYear: Before 1922 AD\r\n\nMedium: Illustration\r\n\nSource: Myths and Legends \n    of China\r\nLocation: Unknown\r"
+      summary: ""
+      tourSection: "Daoism"
+    - image: {fileID: 21300000, guid: 254d6684aca566a4892d3e96a473f45d, type: 3}
+      title: "The Eight Immortals"
+      description: "Group: Daoism\r\n\nContinent: Asia\r\n\nArtist: Unidentified Painter\r\n\nYear: 17th Century\r\n\nMedium: Scroll, Ink, Silk\r\n\nSource: Met Museum\r\n\nLocation: Japan\r"
+      summary: ""
+      tourSection: "Daoism"
+    - image: {fileID: 21300000, guid: db162aed7b6dc66478875b633ed45381, type: 3}
+      title: "Jade Emperor"
+      description: "Group: Confucianism/Daoism\r\n\nContinent: Asia\r\n\nArtist: Anonymous\r\n\nYear: 16th Century\r\n\nMedium: Ink, Color, Gold \non Silk\r\nSource: Museum of Fine \nArts\r\nLocation: Ming Dynasty, \nChina\r"
+      summary: ""
+      tourSection: "Confucianism/Daoism"
   onDomeWallSwitched:
     m_PersistentCalls:
       m_Calls: []
@@ -959,60 +948,39 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   artGroup:
-    groupSprites:
-    - {fileID: 21300000, guid: 1fbc369e82bfc80499a0f0115886d897, type: 3}
-    - {fileID: 21300000, guid: b8c7d0b7473ac7f4183fa75baf50fd1a, type: 3}
-    - {fileID: 21300000, guid: 024f853584697954f802c2c114825c36, type: 3}
-    groupTitles:
-    - Cosmic Egg
-    - The School of Athens
-    - The Kiss
-    groupInfo:
-    - "Group: Roman Catholic \n    Church\r\nContinent: Europe\r\n\nArtist: Hildegard
-      von \n    Bingen\r\nYear:  1165 CE\r\n\nMedium: Illustration\r\n\nLocation:
-      Wiesbaden State \n    Library\r"
-    - "Group: Italian\r\n\nContinent: Europe\r\n\nArtist: Raphael\r\n\nYear:  1509\u20131511
-      CE\r\n\nMedium: Fresco\r\n\nLocation: Apostolic Palace, \n    Vatican City\r"
-    - "Group:  N/A\r\n\nContinent: Europe\r\n\nArtist: Gustav Klim\r\n\nYear:  1907
-      - 1908 CE\r\n\nMedium: Oil on canvas\r\n\nLocation: \xD6sterreichische \n   
-      Galerie Belvedere, Vienna, \n    Austria\r"
+    artwork:
+    - image: {fileID: 21300000, guid: 1fbc369e82bfc80499a0f0115886d897, type: 3}
+      title: "Cosmic Egg"
+      description: "Group: Roman Catholic \n    Church\r\nContinent: Europe\r\n\nArtist: Hildegard von \n    Bingen\r\nYear:  1165 CE\r\n\nMedium: Illustration\r\n\nLocation: Wiesbaden State \n    Library\r"
+      summary: ""
+      tourSection: "Europe"
+    - image: {fileID: 21300000, guid: b8c7d0b7473ac7f4183fa75baf50fd1a, type: 3}
+      title: "The School of Athens"
+      description: "Group: Italian\r\n\nContinent: Europe\r\n\nArtist: Raphael\r\n\nYear:  1509–1511 CE\r\n\nMedium: Fresco\r\n\nLocation: Apostolic Palace, \n    Vatican City\r"
+      summary: ""
+      tourSection: "Europe"
+    - image: {fileID: 21300000, guid: 024f853584697954f802c2c114825c36, type: 3}
+      title: "The Kiss"
+      description: "Group:  N/A\r\n\nContinent: Europe\r\n\nArtist: Gustav Klim\r\n\nYear:  1907 - 1908 CE\r\n\nMedium: Oil on canvas\r\n\nLocation: Österreichische \n Galerie Belvedere, Vienna, \n    Austria\r"
+      summary: ""
+      tourSection: "Europe"
   religionGroup:
-    groupSprites:
-    - {fileID: 21300000, guid: 4b9c9ca9b9b0a7041aaab9c00868e648, type: 3}
-    - {fileID: 21300000, guid: 6601fc907817a234faea5e9f8dfddb6e, type: 3}
-    - {fileID: 21300000, guid: fd96bf89e0993d648b81ea642538263d, type: 3}
-    groupTitles:
-    - "Ezekiel\u2019s Vision"
-    - 10 Commandments
-    - Ark of the Covenant
-    groupInfo:
-    - "Group: Judaism\r\n\nContinent: Ancient Near East\r\n\nArtist: Matth\xE4us
-      Merian\r\n\nYear: Before 1650 AD\r\n\nMedium: Illustration\r\n\nSource: Book
-      of Ezekiel\r\n\nLocation: Neo-Babylonian Empire\r\r\n"
-    - "Group: Judaism\r\n\nContinent: Ancient Near East\r\n\nArtist: Gustave Dor\xE9\r\n\nYear:
-      1866 AD\r\n\nMedium: Illustration\r\n\nSource: Book of Exodus\r\n\nLocation:
-      Mount Sinai\r"
-    - 'Group: Judaism
-
-
-      Continent: Ancient Near East
-
-
-      Artist: Benjamin
-      West
-
-
-      Year: 1800 AD
-
-
-      Medium: Oil on wood
-
-
-      Source: Book
-      of Joshua
-
-
-      Location: River Jordan'
+    artwork:
+    - image: {fileID: 21300000, guid: 4b9c9ca9b9b0a7041aaab9c00868e648, type: 3}
+      title: "Ezekiel’s Vision"
+      description: "Group: Judaism\r\n\nContinent: Ancient Near East\r\n\nArtist: Matthäus Merian\r\n\nYear: Before 1650 AD\r\n\nMedium: Illustration\r\n\nSource: Book of Ezekiel\r\n\nLocation: Neo-Babylonian Empire\r\r\n"
+      summary: ""
+      tourSection: "Judaism"
+    - image: {fileID: 21300000, guid: 6601fc907817a234faea5e9f8dfddb6e, type: 3}
+      title: "10 Commandments"
+      description: "Group: Judaism\r\n\nContinent: Ancient Near East\r\n\nArtist: Gustave Doré\r\n\nYear: 1866 AD\r\n\nMedium: Illustration\r\n\nSource: Book of Exodus\r\n\nLocation: Mount Sinai\r"
+      summary: ""
+      tourSection: "Judaism"
+    - image: {fileID: 21300000, guid: fd96bf89e0993d648b81ea642538263d, type: 3}
+      title: "Ark of the Covenant"
+      description: "Group: Judaism\n\nContinent: Ancient Near East\n\nArtist: Benjamin West\n\nYear: 1800 AD\n\nMedium: Oil on wood\n\nSource: Book of Joshua\n\nLocation: River Jordan"
+      summary: ""
+      tourSection: "Judaism"
   onDomeWallSwitched:
     m_PersistentCalls:
       m_Calls: []
@@ -1283,13 +1251,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   artGroup:
-    groupSprites: []
-    groupTitles: []
-    groupInfo: []
+    artwork: []
   religionGroup:
-    groupSprites: []
-    groupTitles: []
-    groupInfo: []
+    artwork: []
   onDomeWallSwitched:
     m_PersistentCalls:
       m_Calls: []
@@ -1390,13 +1354,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   artGroup:
-    groupSprites: []
-    groupTitles: []
-    groupInfo: []
+    artwork: []
   religionGroup:
-    groupSprites: []
-    groupTitles: []
-    groupInfo: []
+    artwork: []
   onDomeWallSwitched:
     m_PersistentCalls:
       m_Calls: []
@@ -1580,14 +1540,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   artGroup:
-    groupSprites: []
-    groupTitles: []
-    groupInfo: []
+    artwork: []
   religionGroup:
-    groupSprites:
-    - {fileID: 21300000, guid: f052994bfb5ec96409ae7c5cadbf3d9a, type: 3}
-    groupTitles: []
-    groupInfo: []
+    artwork:
+    - image: {fileID: 21300000, guid: f052994bfb5ec96409ae7c5cadbf3d9a, type: 3}
+      title: ""
+      description: ""
+      summary: ""
+      tourSection: ""
   onDomeWallSwitched:
     m_PersistentCalls:
       m_Calls: []
@@ -1756,41 +1716,39 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   artGroup:
-    groupSprites:
-    - {fileID: 21300000, guid: e48d866ab422eab44aeb3d8eaf75bf99, type: 3}
-    - {fileID: 21300000, guid: e0ff7ef5699f32e4db05c2d14295f5c0, type: 3}
-    - {fileID: 21300000, guid: 9bcdcd1d1eada7140a366d204fdc4da8, type: 3}
-    groupTitles:
-    - Wangchaun Villa
-    - Fine Wind, Clear Morning
-    - Mega Mendung
-    groupInfo:
-    - "Group: Qing dynasty\r\n\nContinent: Asia\r\n\nArtist: Wang Yuanqi\r\n\nYear:
-      1711 CE\r\n\nMedium: Handscroll, ink\r\n\nLocation: Shaanxi province,\n   
-      China\r"
-    - "Group: Japanese \r\n\nContinent: Asia\r\n\nArtist: Katsushika Hokusai\r\n\nYear:
-      1830\u20131832 CE\r\n\nMedium: Woodblock print\r\n\nLocation: Museums worlwide\r"
-    - "Group: Cirebonese\r\n\nContinent: Asia\r\n\nArtist: A King of the Pajajaran
-      \n    Kingdom\r\nYear: 923-1428 CE\r\n\nMedium: Paint on cloth\r\n\nLocation:
-      Cirebon, Indonesia \r"
+    artwork:
+    - image: {fileID: 21300000, guid: e48d866ab422eab44aeb3d8eaf75bf99, type: 3}
+      title: "Wangchaun Villa"
+      description: "Group: Qing dynasty\r\n\nContinent: Asia\r\n\nArtist: Wang Yuanqi\r\n\nYear: 1711 CE\r\n\nMedium: Handscroll, ink\r\n\nLocation: Shaanxi province,\n China\r"
+      summary: ""
+      tourSection: "Asia"
+    - image: {fileID: 21300000, guid: e0ff7ef5699f32e4db05c2d14295f5c0, type: 3}
+      title: "Fine Wind, Clear Morning"
+      description: "Group: Japanese \r\n\nContinent: Asia\r\n\nArtist: Katsushika Hokusai\r\n\nYear: 1830–1832 CE\r\n\nMedium: Woodblock print\r\n\nLocation: Museums worlwide\r"
+      summary: ""
+      tourSection: "Asia"
+    - image: {fileID: 21300000, guid: 9bcdcd1d1eada7140a366d204fdc4da8, type: 3}
+      title: "Mega Mendung"
+      description: "Group: Cirebonese\r\n\nContinent: Asia\r\n\nArtist: A King of the Pajajaran \n    Kingdom\r\nYear: 923-1428 CE\r\n\nMedium: Paint on cloth\r\n\nLocation: Cirebon, Indonesia \r"
+      summary: ""
+      tourSection: "Asia"
   religionGroup:
-    groupSprites:
-    - {fileID: 21300000, guid: 48f52a9485ed57e4fb64d9343a2e8668, type: 3}
-    - {fileID: 21300000, guid: 48b973f5b51360344be8e7e7fb5775b6, type: 3}
-    - {fileID: 21300000, guid: 8a0a280b758f7a04a8af94ad8e46e0de, type: 3}
-    groupTitles:
-    - Birth of Krishna
-    - Dancing Shiva
-    - Radha & Krishna
-    groupInfo:
-    - "Group: Hinduism/Sikhism\r\n\nContinent: Indian subcontinent\r\n\nArtist: Unknown\r\n\nYear: 
-      Unknown\r\n\nMedium: Unknown\r\n\nSource: Vishnu Purana\r\n\nLocation: Mathura,
-      Northern\n    India\r"
-    - "Group: Hinduism/Sikhism\r\n\nContinent: Asia\r\n\nArtist: N/A\r\n\nYear: 5th
-      or 6th century AD\r\n\nMedium: N/A\r\n\nSource: Tevaram and \n    Thiruvasagam\nLocation:
-      Southern India\r\n"
-    - "Group: Hinduism/Sikhism\r\n\nContinent: Asia\r\n\nArtist: N/A\r\n\nYear: 1
-      AD\r\n\nMedium: N/A\r\n\nSource: Gatha Saptasati\r\n\nLocation: India\r"
+    artwork:
+    - image: {fileID: 21300000, guid: 48f52a9485ed57e4fb64d9343a2e8668, type: 3}
+      title: "Birth of Krishna"
+      description: "Group: Hinduism/Sikhism\r\n\nContinent: Indian subcontinent\r\n\nArtist: Unknown\r\n\nYear: Unknown\r\n\nMedium: Unknown\r\n\nSource: Vishnu Purana\r\n\nLocation: Mathura, Northern\n    India\r"
+      summary: ""
+      tourSection: "Hinduism/Sikhism"
+    - image: {fileID: 21300000, guid: 48b973f5b51360344be8e7e7fb5775b6, type: 3}
+      title: "Dancing Shiva"
+      description: "Group: Hinduism/Sikhism\r\n\nContinent: Asia\r\n\nArtist: N/A\r\n\nYear: 5th or 6th century AD\r\n\nMedium: N/A\r\n\nSource: Tevaram and \n    Thiruvasagam\nLocation: Southern India\r\n"
+      summary: ""
+      tourSection: "Hinduism/Sikhism"
+    - image: {fileID: 21300000, guid: 8a0a280b758f7a04a8af94ad8e46e0de, type: 3}
+      title: "Radha & Krishna"
+      description: "Group: Hinduism/Sikhism\r\n\nContinent: Asia\r\n\nArtist: N/A\r\n\nYear: 1 AD\r\n\nMedium: N/A\r\n\nSource: Gatha Saptasati\r\n\nLocation: India\r"
+      summary: ""
+      tourSection: "Hinduism/Sikhism"
   onDomeWallSwitched:
     m_PersistentCalls:
       m_Calls: []
@@ -1891,13 +1849,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   artGroup:
-    groupSprites: []
-    groupTitles: []
-    groupInfo: []
+    artwork: []
   religionGroup:
-    groupSprites: []
-    groupTitles: []
-    groupInfo: []
+    artwork: []
   onDomeWallSwitched:
     m_PersistentCalls:
       m_Calls: []
@@ -1998,13 +1952,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   artGroup:
-    groupSprites: []
-    groupTitles: []
-    groupInfo: []
+    artwork: []
   religionGroup:
-    groupSprites: []
-    groupTitles: []
-    groupInfo: []
+    artwork: []
   onDomeWallSwitched:
     m_PersistentCalls:
       m_Calls: []
@@ -2173,39 +2123,39 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   artGroup:
-    groupSprites:
-    - {fileID: 21300000, guid: c02de874cfaefa749a111dec927ec501, type: 3}
-    - {fileID: 21300000, guid: 39be3a81e6087754bbc58e326a40d221, type: 3}
-    - {fileID: 21300000, guid: 93318040e70f54b4d96da6bd2e6e3fb4, type: 3}
-    groupTitles:
-    - Emu in the Sky
-    - Untitled
-    - Gunyalungalung
-    groupInfo:
-    - "Group: Aboriginals  \r\n\nContinent: Australia \r\n\nArtist: Barnaby and Ray\n   
-      Norris\r\nYear: Approx. 2007\r\n\nMedium: Photograph \r\n\nLocation: N/A\r"
-    - "Group: Aboriginals \r\n\nContinent: Australia\r\n\nArtist: Belanjee\r\n\nYear:
-      Unknown\r\n\nMedium: Acrylic on canvas\r\n\nLocation: N/A\r"
-    - "Group: Aboriginal\r\n\nContinent: Australia\r\n\nArtist: Belanjee\r\n\nYear:
-      Unknown \r\n\nMedium: Ochre on paper\r\n\nLocation: Unknown"
+    artwork:
+    - image: {fileID: 21300000, guid: c02de874cfaefa749a111dec927ec501, type: 3}
+      title: "Emu in the Sky"
+      description: "Group: Aboriginals  \r\n\nContinent: Australia \r\n\nArtist: Barnaby and Ray\n Norris\r\nYear: Approx. 2007\r\n\nMedium: Photograph \r\n\nLocation: N/A\r"
+      summary: ""
+      tourSection: "Australia"
+    - image: {fileID: 21300000, guid: 39be3a81e6087754bbc58e326a40d221, type: 3}
+      title: "Untitled"
+      description: "Group: Aboriginals \r\n\nContinent: Australia\r\n\nArtist: Belanjee\r\n\nYear: Unknown\r\n\nMedium: Acrylic on canvas\r\n\nLocation: N/A\r"
+      summary: ""
+      tourSection: "Australia"
+    - image: {fileID: 21300000, guid: 93318040e70f54b4d96da6bd2e6e3fb4, type: 3}
+      title: "Gunyalungalung"
+      description: "Group: Aboriginal\r\n\nContinent: Australia\r\n\nArtist: Belanjee\r\n\nYear: Unknown \r\n\nMedium: Ochre on paper\r\n\nLocation: Unknown"
+      summary: ""
+      tourSection: "Australia"
   religionGroup:
-    groupSprites:
-    - {fileID: 21300000, guid: e64dfe12b66d4324bb1539be531f0e08, type: 3}
-    - {fileID: 21300000, guid: 203c69bcbaef89f4a866a099b5186f91, type: 3}
-    - {fileID: 21300000, guid: a0e1a394d8e5b61499507a382eb9faf9, type: 3}
-    groupTitles:
-    - 24 Tirthankaras
-    - Tsongkhapa Thangka
-    - "Siddh\u0101rtha Guatama"
-    groupInfo:
-    - "Group: Jainism\r\n\nContinent: Indian subcontinent\r\n\nArtist: Unknown\r\n\nYear:
-      1850 AD\r\n\nMedium: Unknown\r\n\nSource: Jain Miniature\n    Painting\r\nLocation:
-      Japiur, Rajasthan, \n    India\r"
-    - "Group: Tibetan Buddhism \r\n\nContinent: Indian subcontinent\r\n\nArtist:
-      Unknown\r\n\nYear: 18th Century\r\n\nMedium: Pigments on cloth\r\n\nSource:
-      Kyi Monastery\r\n\nLocation: Tibet\r"
-    - "Group: Buddhism\r\n\nContinent: Indian subcontinent\r\n\nArtist: Unknown\r\n\nYear:
-      Unknown\r\n\nMedium: Unknown\r\n\nSource: P\u0101li Canon\r\n\nLocation: Unknown\r"
+    artwork:
+    - image: {fileID: 21300000, guid: e64dfe12b66d4324bb1539be531f0e08, type: 3}
+      title: "24 Tirthankaras"
+      description: "Group: Jainism\r\n\nContinent: Indian subcontinent\r\n\nArtist: Unknown\r\n\nYear: 1850 AD\r\n\nMedium: Unknown\r\n\nSource: Jain Miniature\n    Painting\r\nLocation: Japiur, Rajasthan, \n    India\r"
+      summary: ""
+      tourSection: "Jainism"
+    - image: {fileID: 21300000, guid: 203c69bcbaef89f4a866a099b5186f91, type: 3}
+      title: "Tsongkhapa Thangka"
+      description: "Group: Tibetan Buddhism \r\n\nContinent: Indian subcontinent\r\n\nArtist: Unknown\r\n\nYear: 18th Century\r\n\nMedium: Pigments on cloth\r\n\nSource: Kyi Monastery\r\n\nLocation: Tibet\r"
+      summary: ""
+      tourSection: "Tibetan Buddhism"
+    - image: {fileID: 21300000, guid: a0e1a394d8e5b61499507a382eb9faf9, type: 3}
+      title: "Siddhārtha Guatama"
+      description: "Group: Buddhism\r\n\nContinent: Indian subcontinent\r\n\nArtist: Unknown\r\n\nYear: Unknown\r\n\nMedium: Unknown\r\n\nSource: Pāli Canon\r\n\nLocation: Unknown\r"
+      summary: ""
+      tourSection: "Buddhism"
   onDomeWallSwitched:
     m_PersistentCalls:
       m_Calls: []
@@ -2306,14 +2256,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   artGroup:
-    groupSprites: []
-    groupTitles: []
-    groupInfo: []
+    artwork: []
   religionGroup:
-    groupSprites:
-    - {fileID: 21300000, guid: 27891fbc1e5f2404f8d1531ddbb59df8, type: 3}
-    groupTitles: []
-    groupInfo: []
+    artwork:
+    - image: {fileID: 21300000, guid: 27891fbc1e5f2404f8d1531ddbb59df8, type: 3}
+      title: ""
+      description: ""
+      summary: ""
+      tourSection: ""
   onDomeWallSwitched:
     m_PersistentCalls:
       m_Calls: []
@@ -2414,14 +2364,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   artGroup:
-    groupSprites: []
-    groupTitles: []
-    groupInfo: []
+    artwork: []
   religionGroup:
-    groupSprites:
-    - {fileID: 21300000, guid: d52b70e43d86fbb4da20c008153da400, type: 3}
-    groupTitles: []
-    groupInfo: []
+    artwork:
+    - image: {fileID: 21300000, guid: d52b70e43d86fbb4da20c008153da400, type: 3}
+      title: ""
+      description: ""
+      summary: ""
+      tourSection: ""
   onDomeWallSwitched:
     m_PersistentCalls:
       m_Calls: []
@@ -2722,42 +2672,39 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   artGroup:
-    groupSprites:
-    - {fileID: 21300000, guid: 10931c494fb9d3140a08a97a6bd299f0, type: 3}
-    - {fileID: 21300000, guid: 44ffb0182d7ff294a86184d1a71e10b6, type: 3}
-    - {fileID: 21300000, guid: 2fd01d13f4967674b8f3ff2d3d9801bc, type: 3}
-    groupTitles:
-    - Landru in the Hotel
-    - Nazca Lines
-    - The Third World
-    groupInfo:
-    - "Group: Argentinian \r\n\nContinent: South America\r\n\nArtist: Antonio Berni\r\n\nYear:
-      1932 CE\r\n\nMedium: Oil on canvas\r\n\nLocation: Private Collection\r"
-    - "Group: Nazca people\r\n\nContinent: South America\r\n\nArtist: Nazca people\r\n\nYear:
-      500 BC - 500 BCE\r\n\nMedium: Geoglyphs made \n    in soil\r\nLocation: Nazca
-      Desert, \n    Peru\r"
-    - "Group: Cuban\r\n\nContinent: South America\r\n\nArtist: Wifredo Lam\r\n\nYear: 
-      1965 CE\r\n\nMedium: Oil on Canvas\r\n\nLocation: Museo Nacional de \n    Bellas
-      Artes de La Habana\r"
+    artwork:
+    - image: {fileID: 21300000, guid: 10931c494fb9d3140a08a97a6bd299f0, type: 3}
+      title: "Landru in the Hotel"
+      description: "Group: Argentinian \r\n\nContinent: South America\r\n\nArtist: Antonio Berni\r\n\nYear: 1932 CE\r\n\nMedium: Oil on canvas\r\n\nLocation: Private Collection\r"
+      summary: ""
+      tourSection: "South America"
+    - image: {fileID: 21300000, guid: 44ffb0182d7ff294a86184d1a71e10b6, type: 3}
+      title: "Nazca Lines"
+      description: "Group: Nazca people\r\n\nContinent: South America\r\n\nArtist: Nazca people\r\n\nYear: 500 BC - 500 BCE\r\n\nMedium: Geoglyphs made \n    in soil\r\nLocation: Nazca Desert, \n    Peru\r"
+      summary: ""
+      tourSection: "South America"
+    - image: {fileID: 21300000, guid: 2fd01d13f4967674b8f3ff2d3d9801bc, type: 3}
+      title: "The Third World"
+      description: "Group: Cuban\r\n\nContinent: South America\r\n\nArtist: Wifredo Lam\r\n\nYear: 1965 CE\r\n\nMedium: Oil on Canvas\r\n\nLocation: Museo Nacional de \n    Bellas Artes de La Habana\r"
+      summary: ""
+      tourSection: "South America"
   religionGroup:
-    groupSprites:
-    - {fileID: 21300000, guid: cfc0165ae29ca0442b67557c6f26182e, type: 3}
-    - {fileID: 21300000, guid: fcde7075452e0614daefafa71b8a90b5, type: 3}
-    - {fileID: 21300000, guid: 536acfd57c95e7447a60de7da273c720, type: 3}
-    groupTitles:
-    - Muhammad leads prayer
-    - The Kaaba
-    - Muhammad visiting Paradise
-    groupInfo:
-    - "Group: Islam \r\n\nContinent: Arabic Peninsula\r\n\nArtist: Unknown Artist\r\n\nYear:
-      Medieval Persia\r\n\nMedium: Unknown\r\n\nSource: The Middle Ages\r\n\nLocation:
-      Unknown\r"
-    - "Group: Islam\r\n\nContinent: Arabic Peninsula\r\n\nArtist: Abraham\r\n\nYear:
-      Rebuilt in 608 AD\r\n\nMedium: Marble, Gray stone \r\n\nSource: Unknown\r\n\nLocation:
-      Mecca, Saudi \n    Arabia"
-    - "Group: Islam\r\n\nContinent: Ancient Near East\r\n\nArtist: Unknown\r\n\nYear: 
-      15th Century\r\n\nMedium: Unknown \r\n\nSource: Miraj Nama\r\n\nLocation: Bibliotheque\n   
-      Nationale, Paris\r"
+    artwork:
+    - image: {fileID: 21300000, guid: cfc0165ae29ca0442b67557c6f26182e, type: 3}
+      title: "Muhammad leads prayer"
+      description: "Group: Islam \r\n\nContinent: Arabic Peninsula\r\n\nArtist: Unknown Artist\r\n\nYear: Medieval Persia\r\n\nMedium: Unknown\r\n\nSource: The Middle Ages\r\n\nLocation: Unknown\r"
+      summary: ""
+      tourSection: "Islam"
+    - image: {fileID: 21300000, guid: fcde7075452e0614daefafa71b8a90b5, type: 3}
+      title: "The Kaaba"
+      description: "Group: Islam\r\n\nContinent: Arabic Peninsula\r\n\nArtist: Abraham\r\n\nYear: Rebuilt in 608 AD\r\n\nMedium: Marble, Gray stone \r\n\nSource: Unknown\r\n\nLocation: Mecca, Saudi \n    Arabia"
+      summary: ""
+      tourSection: "Islam"
+    - image: {fileID: 21300000, guid: 536acfd57c95e7447a60de7da273c720, type: 3}
+      title: "Muhammad visiting Paradise"
+      description: "Group: Islam\r\n\nContinent: Ancient Near East\r\n\nArtist: Unknown\r\n\nYear: 15th Century\r\n\nMedium: Unknown \r\n\nSource: Miraj Nama\r\n\nLocation: Bibliotheque\n Nationale, Paris\r"
+      summary: ""
+      tourSection: "Islam"
   onDomeWallSwitched:
     m_PersistentCalls:
       m_Calls: []
@@ -2941,13 +2888,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   artGroup:
-    groupSprites: []
-    groupTitles: []
-    groupInfo: []
+    artwork: []
   religionGroup:
-    groupSprites: []
-    groupTitles: []
-    groupInfo: []
+    artwork: []
   onDomeWallSwitched:
     m_PersistentCalls:
       m_Calls: []
@@ -3048,14 +2991,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   artGroup:
-    groupSprites: []
-    groupTitles: []
-    groupInfo: []
+    artwork: []
   religionGroup:
-    groupSprites:
-    - {fileID: 21300000, guid: cafa349f289d5c343803b1e11d01d11b, type: 3}
-    groupTitles: []
-    groupInfo: []
+    artwork:
+    - image: {fileID: 21300000, guid: cafa349f289d5c343803b1e11d01d11b, type: 3}
+      title: ""
+      description: ""
+      summary: ""
+      tourSection: ""
   onDomeWallSwitched:
     m_PersistentCalls:
       m_Calls: []
@@ -3156,15 +3099,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   artGroup:
-    groupSprites:
-    - {fileID: 21300000, guid: 62988204f1d34214fb4d45aa0ac4e7ac, type: 3}
-    groupTitles: []
-    groupInfo: []
+    artwork:
+    - image: {fileID: 21300000, guid: 62988204f1d34214fb4d45aa0ac4e7ac, type: 3}
+      title: ""
+      description: ""
+      summary: ""
+      tourSection: ""
   religionGroup:
-    groupSprites:
-    - {fileID: 21300000, guid: 62988204f1d34214fb4d45aa0ac4e7ac, type: 3}
-    groupTitles: []
-    groupInfo: []
+    artwork:
+    - image: {fileID: 21300000, guid: 62988204f1d34214fb4d45aa0ac4e7ac, type: 3}
+      title: ""
+      description: ""
+      summary: ""
+      tourSection: ""
   onDomeWallSwitched:
     m_PersistentCalls:
       m_Calls: []
@@ -3418,42 +3365,39 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   artGroup:
-    groupSprites:
-    - {fileID: 21300000, guid: b259939a3b29af34a972bf435601abbf, type: 3}
-    - {fileID: 21300000, guid: 8644dc304f4b3fc4380b494414093892, type: 3}
-    - {fileID: 21300000, guid: a9acaf73e0a87624b9ac635984c43677, type: 3}
-    groupTitles:
-    - The Death of General Wolfe
-    - Nighthawks
-    - The Two Fridas
-    groupInfo:
-    - "Group: Anglo-American\n\nContinent: North America\n\nArtist: Benjamin West\n\nYear:
-      1770 CE\n\nMedium: Oil Painting\n\nLocation: National Gallery of\n    Canada"
-    - "Group: American\n\nContinent: North America\n\nArtist: Edward Hopper\n\nYear:
-      1942 CE\n\nMedium: Oil on canvas\n\nLocation: School of The Art\n    Institute
-      of Chicago"
-    - "Group: Mexican\n\nContinent: North America\n\nArtist: Frida Kahlo\n\nYear:
-      1939 CE\n\nMedium: Oil Paint\n\nLocation: Museo de Arte\n    Moderno, Mexico
-      City"
+    artwork:
+    - image: {fileID: 21300000, guid: b259939a3b29af34a972bf435601abbf, type: 3}
+      title: "The Death of General Wolfe"
+      description: "Group: Anglo-American\n\nContinent: North America\n\nArtist: Benjamin West\n\nYear: 1770 CE\n\nMedium: Oil Painting\n\nLocation: National Gallery of\n    Canada"
+      summary: ""
+      tourSection: "North America"
+    - image: {fileID: 21300000, guid: 8644dc304f4b3fc4380b494414093892, type: 3}
+      title: "Nighthawks"
+      description: "Group: American\n\nContinent: North America\n\nArtist: Edward Hopper\n\nYear: 1942 CE\n\nMedium: Oil on canvas\n\nLocation: School of The Art\n    Institute of Chicago"
+      summary: ""
+      tourSection: "North America"
+    - image: {fileID: 21300000, guid: a9acaf73e0a87624b9ac635984c43677, type: 3}
+      title: "The Two Fridas"
+      description: "Group: Mexican\n\nContinent: North America\n\nArtist: Frida Kahlo\n\nYear: 1939 CE\n\nMedium: Oil Paint\n\nLocation: Museo de Arte\n    Moderno, Mexico City"
+      summary: ""
+      tourSection: "North America"
   religionGroup:
-    groupSprites:
-    - {fileID: 21300000, guid: e77859d70feb5854a9b9378173dea01a, type: 3}
-    - {fileID: 21300000, guid: 196d3a487624e17448720bc22cb875a6, type: 3}
-    - {fileID: 21300000, guid: 0b224e04d8b6c454b8a34e132105aecf, type: 3}
-    groupTitles:
-    - Ecstacy of Saint Taresa
-    - The Crucifixion
-    - The Adoration of the Magi
-    groupInfo:
-    - "Group: Christianity\n\nContinent: Europe\n\nArtist: Gian Lorenzo Berini\n\nYear:
-      1647-1652 AD\n\nMedium: White Marble\n\nSource: The Life of Teresa Jesus\n\nLocation:
-      Church of Santa Maria\n    della Vittoria, Rome"
-    - "Group: Christianity\n\nContinent: N/A\n\nArtist: Rembrandt\n\nYear: 1631 AD\n\nMedium:
-      Oil on canvas\n\nSource: Gospel of Matthew \n    and Luke\nLocation: Leiden
-      or Amsterdam\n    Netherlands"
-    - "Group: Christianity\n\nContinent: Ancient Near East\n\nArtist: Sandro Botticelli\n\nYear:
-      1478-1482 AD\n\nMedium: Tempera and Oil on \n    wood\nSource: Gospel of Matthew\n\nLocation:
-      Bethlehem, Judea "
+    artwork:
+    - image: {fileID: 21300000, guid: e77859d70feb5854a9b9378173dea01a, type: 3}
+      title: "Ecstacy of Saint Taresa"
+      description: "Group: Christianity\n\nContinent: Europe\n\nArtist: Gian Lorenzo Berini\n\nYear: 1647-1652 AD\n\nMedium: White Marble\n\nSource: The Life of Teresa Jesus\n\nLocation: Church of Santa Maria\n    della Vittoria, Rome"
+      summary: ""
+      tourSection: "Christianity"
+    - image: {fileID: 21300000, guid: 196d3a487624e17448720bc22cb875a6, type: 3}
+      title: "The Crucifixion"
+      description: "Group: Christianity\n\nContinent: N/A\n\nArtist: Rembrandt\n\nYear: 1631 AD\n\nMedium: Oil on canvas\n\nSource: Gospel of Matthew \n    and Luke\nLocation: Leiden or Amsterdam\n    Netherlands"
+      summary: ""
+      tourSection: "Christianity"
+    - image: {fileID: 21300000, guid: 0b224e04d8b6c454b8a34e132105aecf, type: 3}
+      title: "The Adoration of the Magi"
+      description: "Group: Christianity\n\nContinent: Ancient Near East\n\nArtist: Sandro Botticelli\n\nYear: 1478-1482 AD\n\nMedium: Tempera and Oil on \n    wood\nSource: Gospel of Matthew\n\nLocation: Bethlehem, Judea "
+      summary: ""
+      tourSection: "Christianity"
   onDomeWallSwitched:
     m_PersistentCalls:
       m_Calls: []
@@ -3554,14 +3498,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   artGroup:
-    groupSprites: []
-    groupTitles: []
-    groupInfo: []
+    artwork: []
   religionGroup:
-    groupSprites:
-    - {fileID: 21300000, guid: f8e6f3605ae6fb545ab6231de80fa15b, type: 3}
-    groupTitles: []
-    groupInfo: []
+    artwork:
+    - image: {fileID: 21300000, guid: f8e6f3605ae6fb545ab6231de80fa15b, type: 3}
+      title: ""
+      description: ""
+      summary: ""
+      tourSection: ""
   onDomeWallSwitched:
     m_PersistentCalls:
       m_Calls: []
@@ -3747,14 +3691,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   artGroup:
-    groupSprites: []
-    groupTitles: []
-    groupInfo: []
+    artwork: []
   religionGroup:
-    groupSprites:
-    - {fileID: 21300000, guid: de70f3e7e1b737c4ba7eb92e0d9bfcd0, type: 3}
-    groupTitles: []
-    groupInfo: []
+    artwork:
+    - image: {fileID: 21300000, guid: de70f3e7e1b737c4ba7eb92e0d9bfcd0, type: 3}
+      title: ""
+      description: ""
+      summary: ""
+      tourSection: ""
   onDomeWallSwitched:
     m_PersistentCalls:
       m_Calls: []

@@ -2,75 +2,85 @@ using UnityEngine;
 
 public sealed class AudioManager : MonoBehaviour
 {
-    [SerializeField] AudioSource audioSource;
-    [SerializeField] HotspotController hotspotController; // lack of time
+    [SerializeField] private AudioSource audioSource;
+    [SerializeField] private ZoomCanvas paintingView;
+    [SerializeField] private TTS narration;
 
-    private UnityEngine.UI.Slider musicVolumeSlider;
+    private bool hasSelection;
+    private bool waitingForTitle;
+
+    [SerializeField] private Save settings;
+
+    private void Awake()
+    {
+        if (paintingView == null) paintingView = FindFirstObjectByType<ZoomCanvas>(FindObjectsInactive.Include);
+        if (narration == null) narration = FindFirstObjectByType<TTS>();
+    }
+
+    private void OnEnable()
+    {
+        if (paintingView == null) return;
+        paintingView.PaintingSelected += SelectPainting;
+        paintingView.PaintingDismissed += StopPainting;
+    }
+
+    private void OnDisable()
+    {
+        if (paintingView != null)
+        {
+            paintingView.PaintingSelected -= SelectPainting;
+            paintingView.PaintingDismissed -= StopPainting;
+        }
+        StopPainting();
+    }
 
     private void Start()
     {
-        var settings = FindFirstObjectByType<Save>();
-        if (settings == null || audioSource == null) return;
-        musicVolumeSlider = settings.MusicVolumeSlider;
-        if (musicVolumeSlider == null) return;
-        SetPaintingVolume(musicVolumeSlider.value);
-        musicVolumeSlider.onValueChanged.AddListener(SetPaintingVolume);
+        if (settings == null) settings = FindFirstObjectByType<Save>();
+        if (settings == null) return;
+        SetPaintingVolume(settings.MusicLevel);
+        settings.MusicLevelChanged += SetPaintingVolume;
     }
 
-    private void SetPaintingVolume(float value)
+    private void SetPaintingVolume(float level)
     {
-        audioSource.volume = Mathf.InverseLerp(musicVolumeSlider.minValue, musicVolumeSlider.maxValue, value);
+        if (audioSource != null) audioSource.volume = level;
     }
 
     private void OnDestroy()
     {
-        if (musicVolumeSlider != null)
-            musicVolumeSlider.onValueChanged.RemoveListener(SetPaintingVolume);
+        if (settings != null) settings.MusicLevelChanged -= SetPaintingVolume;
     }
 
-    public void SwitchAudioAtPainting(GameObject stand)
+    private void SelectPainting(PaintingDataHolder painting)
     {
-        if (audioSource == null || stand == null) return;
-        if (stand.TryGetComponent<PaintingData>(out var data))
+        StopPainting();
+        hasSelection = true;
+        if (audioSource != null)
         {
-            AudioClip clip = data.paintingData.paintingClip;
-            if (clip != null)
-            {
-                if (clip == audioSource.clip)
-                {
-                    if (audioSource.isPlaying)
-                        audioSource.Pause();
-                    else
-                        audioSource.UnPause();
-                }
-                else
-                {
-                    audioSource.clip = clip;
-                    if (!audioSource.isPlaying)
-                        audioSource.Play();
-                    else
-                        audioSource.Pause();
-                }
-            }
+            audioSource.clip = painting.paintingClip;
+            audioSource.loop = false;
         }
+        if (narration != null) narration.BeginPainting(painting.paintingName);
+        waitingForTitle = true;
     }
 
-    public void PlayAudioFromClosest()
+    private void LateUpdate()
     {
-        GameObject stand = hotspotController.GetClosestHotspotGameObject();
-        if (stand == null) return;
-        SwitchAudioAtPainting(stand);
+        if (!waitingForTitle || !paintingView.zoomCanvas.isActiveAndEnabled) return;
+        if (narration != null && narration.PaintingTitleIsSpeaking) return;
+
+        waitingForTitle = false;
+        if (audioSource != null && audioSource.clip != null)
+            audioSource.Play();
     }
 
-    public void StopPlayingAudio()
+    private void StopPainting()
     {
-        if (audioSource == null) return;
-        audioSource.Stop();
-    }
-
-    public void PauseAudio()
-    {
-        if (audioSource == null) return;
-        audioSource.Pause();
+        if (!hasSelection) return;
+        hasSelection = false;
+        waitingForTitle = false;
+        if (narration != null) narration.EndPainting();
+        if (audioSource != null) audioSource.Stop();
     }
 }

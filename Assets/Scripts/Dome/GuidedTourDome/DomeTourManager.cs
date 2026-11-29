@@ -1,11 +1,5 @@
-/*
-*   Name: DomeTourManager.cs
-*   Description: Gets DomeTour Information from DomeWall.cs
-*/
-
 using System;
 using System.Collections.Generic;
-using System.Text.RegularExpressions;
 using UnityEngine;
 
 public class DomeTourManager : MonoBehaviour
@@ -62,14 +56,11 @@ public class DomeTourManager : MonoBehaviour
 
     public bool SlideshowComplete => Panel != null && Panel.SlideshowComplete;
 
-    // Preserve existing button bindings and the slideshow start on activation.
-    private void OnEnable() => Panel?.OpenOnEnable();
+    // Existing scene buttons call these methods.
     public void DomeSlideshow() => Panel?.Open();
     public void NextSlide() => Panel?.NextSlide();
     public void PreviousSlide() => Panel?.PreviousSlide();
     public void EndTour() => Panel?.Close();
-
-    internal void OpenForVisit(GameObject visitPanel) => Panel?.OpenForVisit(visitPanel);
 
     internal List<TourSlide> BuildSlides()
     {
@@ -77,13 +68,13 @@ public class DomeTourManager : MonoBehaviour
 
         DomeWall[] walls = FindObjectsOfType<DomeWall>(true);
 
-        var religionEntries = ReadArtwork(walls, DomeWallState.Religion, "Group");
+        var religionEntries = ReadArtwork(walls, DomeWallState.Religion);
         foreach (string title in ReligionTitles)
         {
-            AddSection(slides, religionEntries, DomeWallState.Religion, "Group", title, null);
+            AddSection(slides, religionEntries, DomeWallState.Religion, title, null);
         }
 
-        var artEntries = ReadArtwork(walls, DomeWallState.Art, "Continent");
+        var artEntries = ReadArtwork(walls, DomeWallState.Art);
 
         for (int index = 0; index < ArtTitles.Length; index++)
         {
@@ -91,49 +82,29 @@ public class DomeTourManager : MonoBehaviour
                 ? continentSprites[index]
                 : null;
 
-            AddSection(slides, artEntries, DomeWallState.Art, "Continent", ArtTitles[index], map);
+            AddSection(slides, artEntries, DomeWallState.Art, ArtTitles[index], map);
         }
 
         return slides;
     }
 
-    private static List<(Sprite Sprite, string Section, string Title, string Info, string ShortInfo)>
-        ReadArtwork(DomeWall[] walls, DomeWallState state, string metadataLabel)
+    private static List<DomeArtwork> ReadArtwork(DomeWall[] walls, DomeWallState state)
     {
-        var entries = new List<(Sprite Sprite, string Section, string Title, string Info, string ShortInfo)>();
-        foreach (DomeWall wall in walls)
+        var entries = new List<DomeArtwork>();
+        foreach (var wall in walls)
         {
-            DomeWallSpriteGroup group = wall.GetSpriteGroup(state);
-            if (group?.groupSprites == null) { continue; }
-
-            for (int index = 0; index < group.groupSprites.Length; index++)
-            {
-                Sprite sprite = group.groupSprites[index];
-                if (sprite == null) { continue; }
-
-                string section = ReadMetadata(group.groupInfo, index, metadataLabel);
-                if (string.IsNullOrWhiteSpace(section))
-                {
-                    section = ReadMetadata(group.groupShortInfo, index, metadataLabel);
-                }
-
-                if (string.IsNullOrWhiteSpace(section)) { continue; }
-
-                entries.Add((sprite, section,
-                    GetEntryText(group.groupTitles, index),
-                    GetEntryText(group.groupInfo, index),
-                    GetEntryText(group.groupShortInfo, index)));
-            }
+            var items = wall.GetSpriteGroup(state)?.artwork;
+            if (items == null) continue;
+            foreach (var item in items)
+                if (item?.image != null && !string.IsNullOrWhiteSpace(item.tourSection)) entries.Add(item);
         }
-
         return entries;
     }
 
     private void AddSection(
         List<TourSlide> slides,
-        List<(Sprite Sprite, string Section, string Title, string Info, string ShortInfo)> entries,
+        List<DomeArtwork> entries,
         DomeWallState state,
-        string metadataLabel,
         string title,
         Sprite introImage)
     {
@@ -144,16 +115,16 @@ public class DomeTourManager : MonoBehaviour
 
         foreach (var entry in entries)
         {
-            if (!MatchesSection(entry.Section, title, aliases)) { continue; }
+            if (!MatchesSection(entry.tourSection, title, aliases)) { continue; }
 
             if (string.IsNullOrWhiteSpace(description))
             {
-                description = entry.ShortInfo.Trim();
+                description = entry.summary?.Trim() ?? string.Empty;
             }
 
-            if (entry.Sprite != introImage && addedSprites.Add(entry.Sprite))
+            if (entry.image != introImage && addedSprites.Add(entry.image))
             {
-                artwork.Add((entry.Sprite, entry.Title, entry.Info));
+                artwork.Add((entry.image, entry.title, entry.description));
             }
         }
 
@@ -167,30 +138,10 @@ public class DomeTourManager : MonoBehaviour
         if (artwork.Count > 0) { return; }
 
         Debug.LogWarning(
-            $"No {state} artwork matched '{title}' using {metadataLabel} metadata.",
+            $"No {state} artwork matched '{title}'.",
             this);
 
         if (introImage == null) { slides.Add(new TourSlide(title, description, null)); }
-    }
-
-    private static string ReadMetadata(string[] entries, int index, string label)
-    {
-        if (entries == null || index >= entries.Length ||
-            string.IsNullOrWhiteSpace(entries[index]))
-        {
-            return string.Empty;
-        }
-
-        string text = Regex.Replace(
-            entries[index], @"<br\s*/?>", "\n", RegexOptions.IgnoreCase);
-        text = Regex.Replace(text, @"<[^>]+>", string.Empty);
-
-        Match match = Regex.Match(
-            text,
-            $@"\b{Regex.Escape(label)}[ \t]*:[ \t]*([^\r\n]+)",
-            RegexOptions.IgnoreCase);
-
-        return match.Success ? match.Groups[1].Value.Trim() : string.Empty;
     }
 
     private static bool MatchesSection(string value, string title, string[] aliases)
@@ -234,10 +185,4 @@ public class DomeTourManager : MonoBehaviour
         }
     }
 
-    private static string GetEntryText(string[] entries, int index)
-    {
-        return entries != null && index >= 0 && index < entries.Length
-            ? entries[index] ?? string.Empty
-            : string.Empty;
-    }
 }

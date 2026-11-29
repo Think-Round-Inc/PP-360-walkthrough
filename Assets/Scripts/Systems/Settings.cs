@@ -1,9 +1,3 @@
-/*
-*   Name: Settings.cs
-*   Description: this script is reponsible for managing the setting panel
-*                slides and toggles.
-*/
-
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -33,19 +27,18 @@ public class Settings : MonoBehaviour
         SetMouseSensitivity(mouseSensitivitySlider.value);
     }
 
+    private bool? wasSettingsOpen;
+
     private void Update()
     {
         bool settingsOpen = settingsPanel.activeInHierarchy;
 
+        if (wasSettingsOpen == settingsOpen) return;
+        wasSettingsOpen = settingsOpen;
         viewerController.SetSettingsOpen(settingsOpen);
-
-        if (settingsOpen)
-        {
-            Cursor.visible = true;
-        }
     }
 
-  public void SetBrightness(float value)
+    public void SetBrightness(float value)
     {
         // 100 = normal brightness; 1 = darkest.
         float brightness = Mathf.Clamp(value, 1f, 100f) / 100f;
@@ -56,28 +49,11 @@ public class Settings : MonoBehaviour
 
     public void SetMouseSensitivity(float value)
     {
-        
+
         if (viewerController != null)
         {
             viewerController.SetMouseSensitivity(Mathf.Clamp(value, 1f, 100f));
         }
-    }
-
-    public void SetVolume(float value)
-    {
-        // Pending audio implementation.
-        // Convert to 0–1 when connecting audio:
-        // float volume = Mathf.Clamp(value, 1f, 100f) / 100f;
-    }
-
-    public void SetColorblindMode(bool enabled)
-    {
-        // Pending artist feedback.
-    }
-
-    public void SetVoiceOver(bool enabled)
-    {
-        // Pending audio implementation.
     }
 
     private void OnDestroy()

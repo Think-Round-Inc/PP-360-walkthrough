@@ -1,17 +1,26 @@
 using UnityEngine;
 
-public class ColorSetter : MonoBehaviour
+public sealed class ColorSetter : MonoBehaviour
 {
-    [SerializeField] GameObject[] objects;
-    [SerializeField] Color[] colors = { Color.white };
-
-    private void Start() => SetPathColors();
-
-    public void SetPathColors()
+    [System.Serializable]
+    private struct Assignment
     {
-        for (int i = 0; i < objects.Length; i++)
-            if (i < colors.Length)
-                if (objects[i].TryGetComponent(out Renderer renderer))
-                    renderer.material.SetColor("_Color", colors[i]);
+        public GameObject target;
+        public Color color;
+    }
+
+    [SerializeField] private Assignment[] assignments = System.Array.Empty<Assignment>();
+
+    private void Start() => Apply();
+
+    public void SetPathColors() => Apply();
+
+    private void Apply()
+    {
+        foreach (var assignment in assignments)
+        {
+            if (assignment.target == null || !assignment.target.TryGetComponent(out Renderer renderer)) continue;
+            renderer.material.color = assignment.color;
+        }
     }
 }
