@@ -142768,6 +142768,7 @@ GameObject:
   - component: {fileID: 1673526889}
   - component: {fileID: 1673526886}
   - component: {fileID: 1673526888}
+  - component: {fileID: 710000000000000985}
   m_Layer: 0
   m_Name: ----- VIEWER -----
   m_TagString: Untagged
@@ -240373,6 +240374,29 @@ MonoBehaviour:
   musicVolume: {fileID: 710000000000000003}
   brightness: {fileID: 180134562}
   mouseSensitivity: {fileID: 572844663}
+--- !u!114 &710000000000000985
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1673526884}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 151bf15fdfc440dbb8fd752e1e467b8a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tourNavigation: {fileID: 1577390591}
+  viewerAvatar: {fileID: 3298141741784625412, guid: a8d0304f70dba469794c4f1cf759398f, type: 3}
+  glowMaterials:
+  - {fileID: 2100000, guid: 2d2acb7192f24b549ad3548ebdf36327, type: 2}
+  - {fileID: 2100000, guid: 3b64d425f3a045e897d6ba643a91ace9, type: 2}
+  - {fileID: 2100000, guid: bb6aca35bfed4de2bf82ecb7d787c74c, type: 2}
+  - {fileID: 2100000, guid: bde9cd86fc79482bb997d7648603e7db, type: 2}
+  - {fileID: 2100000, guid: 9857bb65d24b4ba5be201b70cfde3fa8, type: 2}
+  - {fileID: 2100000, guid: 5b95e130c0ee4a48ba48e006fdb4e83e, type: 2}
+  - {fileID: 2100000, guid: 11ac6c10cc084c0eb0b053a9a7cdc22f, type: 2}
+  endpoint: 
 --- !u!33 &874447662570011228
 MeshFilter:
   m_ObjectHideFlags: 0

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 1cf8994c358947a38e33aad0c57b6fa0
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable:
+  - first:
+      43: 4300000
+    second: GlowCone
+  materials:
+    materialImportMode: 0
+  meshes:
+    fileIdsGeneration: 1
+    globalScale: 1
+    useFileScale: 0
