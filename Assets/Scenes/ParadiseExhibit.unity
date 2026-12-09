@@ -35843,10 +35843,6 @@ PrefabInstance:
       value: JeDp10c-2
       objectReference: {fileID: 0}
     - target: {fileID: 242831048443376251, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 784819a1f692a4dcaa5d4319a5e1368d, type: 3}
-    - target: {fileID: 242831048443376251, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: David on a Park Bench along the East River Drive (Within a Year of His
         Death), c. 1952
@@ -35879,10 +35875,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 242831048855463979, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: a429dd6bf8ee24ffca890e4eb087d543, type: 3}
     - target: {fileID: 242831048855463979, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Ray with His Little Sister, Yetta
@@ -36230,43 +36222,23 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[0].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 32126ab372876cf4f84eaf1b21be2ebf, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[0].paintingName
       value: Zephyr Kai and Kea'Lani Zaire Walking by the Beach, Probably Pacifica;
         May 3rd, 2014
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[1].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 32126ab372876cf4f84eaf1b21be2ebf, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[1].paintingName
       value: Ray's Imaginary Backyard
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[2].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 32126ab372876cf4f84eaf1b21be2ebf, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[2].paintingName
       value: Jonathan (with His First Camera), His Mom, Brother and His Mom's Parents,
         1959 or 1960
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[3].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 32126ab372876cf4f84eaf1b21be2ebf, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[3].paintingName
       value: First Time in San Fransisco (Ethan, Raphael, and Jonas at Fisherman's
         Warf), July 2015
-      objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[4].paintingClip
-      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[4].paintingName
@@ -36274,17 +36246,9 @@ PrefabInstance:
         Day, Summer 2017
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[5].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: cc83c80e12db84b70aab766bf69f4862, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[5].paintingName
       value: David Reading The Jewish Daily (at age 60), New York City, 1950
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[6].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: cc83c80e12db84b70aab766bf69f4862, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[6].paintingName
       value: Lee, Reva, Irene, Jonathan and Irving Sacks. Fall, early 1980s
@@ -36299,10 +36263,6 @@ PrefabInstance:
       value: Wilber Springfield Holding Baby Juanita, Probably Texas or Japan, 1949
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[9].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 784819a1f692a4dcaa5d4319a5e1368d, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[9].paintingName
       value: David on a Park Bench along the East River Drive (Within a Year of His
         Death), c. 1952
@@ -36312,10 +36272,6 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 21300000, guid: 343980c3ea610624195001d0ae1cb9d7, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[10].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 784819a1f692a4dcaa5d4319a5e1368d, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[10].paintingName
       value: Irving Feeding His Newborn Granddaughter, Ellen Oct. 2000
       objectReference: {fileID: 0}
@@ -36324,27 +36280,15 @@ PrefabInstance:
       value: Ethan's Bar Mitzvah, Marseille, France, June 2014
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[12].paintingClip
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[12].paintingName
       value: Dinner Out with the Kids; Susanna Holds Kea'lani and Zephyr has Fallen
         Asleep, December 6th, 2013 in Redwood City, CA
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[13].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: dfa012af530a543d2926db983502b5cc, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[13].paintingName
       value: Ray's Mom, Irene, at the Kitchen/Living Room Table, on First Street
         in NY
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[14].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: dfa012af530a543d2926db983502b5cc, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[14].paintingName
       value: Lee's Graduation from Hebrew School Celebrated by Jonathan, Irene and
@@ -36382,17 +36326,9 @@ PrefabInstance:
       value: Zephyr and John Ride Alice's Teacup at Disneyland, August 2018
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[21].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 7eac7b773895d4711866fb1e89822e79, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[21].paintingName
       value: Ray at Camp Loyaltown
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[22].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 7eac7b773895d4711866fb1e89822e79, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[22].paintingName
       value: Lee, Irving and Jonathan on Rosh Hashanah in 1958
@@ -36406,17 +36342,9 @@ PrefabInstance:
       value: Lillian and Juanita, Late 1950's/Early 1960's. Georgia
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[25].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: ff38d39dbfd91486aa280902569272b8, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[25].paintingName
       value: Yetta with Her Aunt Ethel
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[26].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: ff38d39dbfd91486aa280902569272b8, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[26].paintingName
       value: Nothing is More Important Than That I Feel
@@ -36431,10 +36359,6 @@ PrefabInstance:
       value: Juanita as a Teenager, Georgia; 1960's
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[29].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 8a1bd2f366fa74e50b364955afceba92, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[29].paintingName
       value: Ray on His Very First Date
       objectReference: {fileID: 0}
@@ -36442,10 +36366,6 @@ PrefabInstance:
       propertyPath: paintingData.Array.data[2].paintingImage
       value: 
       objectReference: {fileID: 21300000, guid: 595834594e9ee1a4eb5056e85336f3db, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[30].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 8a1bd2f366fa74e50b364955afceba92, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[30].paintingName
       value: Lee and Jonathan; 1965
@@ -36459,17 +36379,9 @@ PrefabInstance:
       value: Zephyr Kai on the Beach near Muir Woods, CA; April 6th, 2014
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[33].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: a429dd6bf8ee24ffca890e4eb087d543, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[33].paintingName
       value: Ray with His Little Sister, Yetta
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[34].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: a429dd6bf8ee24ffca890e4eb087d543, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[34].paintingName
       value: Jonathan and Lee in the Garden on Rosh Hashanah
@@ -36485,18 +36397,10 @@ PrefabInstance:
         August 17, 2013
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[37].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: d375bf44c8e4b40f387809bb8c4e39e4, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[37].paintingName
       value: Ray's Very Special Way of Using His Fingertips to Find the Beauty in
         Life on the Surface of Things
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[38].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: d375bf44c8e4b40f387809bb8c4e39e4, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[38].paintingName
       value: Lee as a Cub Scout, 1962
@@ -36515,17 +36419,9 @@ PrefabInstance:
         SF; February 17, 2014
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[41].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 680c8769c4a064a898783178ebb797ef, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[41].paintingName
       value: Ray's Sister, Yetta, I'm Guessing at Age 5
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[42].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 680c8769c4a064a898783178ebb797ef, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[42].paintingName
       value: Reva, 1967
@@ -36540,17 +36436,9 @@ PrefabInstance:
       value: Kea'lani Zaire at the Beach in Pacifica, May 22, 2012
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[45].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 14a4fb03c2804408fa35f0eb72403e85, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[45].paintingName
       value: Ray's New Younger Sister, Yetta, c. 1943
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[46].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 14a4fb03c2804408fa35f0eb72403e85, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[46].paintingName
       value: Jonathan Romping, Probably 1954
@@ -36565,10 +36453,6 @@ PrefabInstance:
         May 12, 2013
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[49].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: cc1f2cd5ae1fe4261acb2e5662042601, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[49].paintingName
       value: Ray's View of the Neighbor's Back Yard from his Apartment Where He Grew
         Up
@@ -36577,10 +36461,6 @@ PrefabInstance:
       propertyPath: paintingData.Array.data[4].paintingImage
       value: 
       objectReference: {fileID: 21300000, guid: b62a6816a17c23143b0d56517e2c8ff7, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[50].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: cc1f2cd5ae1fe4261acb2e5662042601, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[50].paintingName
       value: Riva outside our home enjoying the aftermath of a winter snow fall (Afternoon)
@@ -36616,10 +36496,6 @@ PrefabInstance:
       propertyPath: paintingData.Array.data[57].paintingName
       value: Danny Reading from the Tora at His Bar Mitzvah
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[58].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 0a6585d9034e5400fac3a8c12f7fd0d0, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[58].paintingName
       value: Yael as a Queen of the Night for Purim
@@ -36659,60 +36535,32 @@ PrefabInstance:
       value: Irene and Irving Dancing at Thier Wdding, Feb. 8, 1948
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[63].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 86357f05d187641ea94c10da2372b708, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[63].paintingName
       value: Rockets of Desire Paying Off for Ray
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[64].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 9e8ead21d0a6d4c6cb122ee6d1f4f6bc, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[64].paintingName
       value: Some Like It Hot | Ray's Aunt's Dancing Instructor (or Someone Like
         That) | Hot Tamale
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[65].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 4c7cc7c1590b74a249703c385b15d01b, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[65].paintingName
       value: Irene's grandfather, Moses Bookspan, As Part of Her Wedding Procession,
         February 8, 1948
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[66].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: c33b8b32b13d0486589c3848a606f21e, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[66].paintingName
       value: Ray at Coney Island with His friend S.C.
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[67].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 176b9de4f32dc445d85f604b1767b916, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[67].paintingName
       value: Yael and a friend at Purim, as a Muslim and a Jew, with A Sign that
         Reads "Peace" Written in Arabic and Hebrew
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[68].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: fecd34896a91f4a7abc77c4dffd8441c, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[68].paintingName
       value: Sailor, Irving on a Stop Over in Hilo, Hawaii, 1946. (Around Noon)
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[69].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 79a4ed4af571d4f51a353368f2687674, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[69].paintingName
       value: Ruth Rosenwald's Mother's Grave Stone in Isreal
@@ -36745,10 +36593,6 @@ PrefabInstance:
         2017
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[72].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 73c4ca63c051f4f5dac3a29cb0d8f1de, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[72].paintingName
       value: Rays Very Special View of the Empire State Building
       objectReference: {fileID: 0}
@@ -36757,26 +36601,14 @@ PrefabInstance:
       value: Susanna Wears Baby Kea'lani Zaire, CA; April 18, 2012
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[74].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: c8a84cd3b2b784316bd403e222c5bf8e, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[74].paintingName
       value: Irene on Her Wedding Day, February 8, 1948
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[75].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: e6b36ab72b9834618a986637a9d177d1, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[75].paintingName
       value: Jonathan on the "Bimah" (of the Congregation Anshai Sfard), Peabody,
         MA, 1963. (Morning)
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[76].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: cccc73ee9efbe4d5389158a9fb0300b4, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[76].paintingName
       value: URI/IRU [Uri Seeing Himself Reflected in You and Vis Versa (If You Please)]
@@ -38201,10 +38033,6 @@ PrefabInstance:
       value: JeDp03a-4
       objectReference: {fileID: 0}
     - target: {fileID: 846440132307420828, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: cc83c80e12db84b70aab766bf69f4862, type: 3}
-    - target: {fileID: 846440132307420828, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Lee, Reva, Irene, Jonathan and Irving Sacks. Fall, early 1980s
       objectReference: {fileID: 0}
@@ -38238,10 +38066,6 @@ PrefabInstance:
       value: 0.7058824
       objectReference: {fileID: 0}
     - target: {fileID: 846440132786113077, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: cc1f2cd5ae1fe4261acb2e5662042601, type: 3}
-    - target: {fileID: 846440132786113077, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Riva outside our home enjoying the aftermath of a winter snow fall (Afternoon)
       objectReference: {fileID: 0}
@@ -38274,10 +38098,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 846440132952300748, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 8a1bd2f366fa74e50b364955afceba92, type: 3}
     - target: {fileID: 846440132952300748, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Lee and Jonathan; 1965
@@ -38326,10 +38146,6 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: 0.9
       objectReference: {fileID: 0}
-    - target: {fileID: 917173388758904331, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: dfa012af530a543d2926db983502b5cc, type: 3}
     - target: {fileID: 917173388758904331, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Ray's Mom, Irene, at the Kitchen/Living Room Table, on First Street
@@ -38735,10 +38551,6 @@ PrefabInstance:
       value: JeDp01a-4
       objectReference: {fileID: 0}
     - target: {fileID: 1086092524502666466, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: d375bf44c8e4b40f387809bb8c4e39e4, type: 3}
-    - target: {fileID: 1086092524502666466, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Lee as a Cub Scout, 1962
       objectReference: {fileID: 0}
@@ -38785,10 +38597,6 @@ PrefabInstance:
       value: 0.7058824
       objectReference: {fileID: 0}
     - target: {fileID: 1086092524765932997, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 7eac7b773895d4711866fb1e89822e79, type: 3}
-    - target: {fileID: 1086092524765932997, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Lee, Irving and Jonathan on Rosh Hashanah in 1958
       objectReference: {fileID: 0}
@@ -38834,10 +38642,6 @@ PrefabInstance:
       value: 0.7058824
       objectReference: {fileID: 0}
     - target: {fileID: 1086092525397679991, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: ff38d39dbfd91486aa280902569272b8, type: 3}
-    - target: {fileID: 1086092525397679991, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Nothing is More Important Than That I Feel
       objectReference: {fileID: 0}
@@ -38866,10 +38670,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 1086092525557358843, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 680c8769c4a064a898783178ebb797ef, type: 3}
     - target: {fileID: 1086092525557358843, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Reva, 1967
@@ -38903,10 +38703,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 1086092526097734445, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 14a4fb03c2804408fa35f0eb72403e85, type: 3}
     - target: {fileID: 1086092526097734445, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Jonathan Romping, Probably 1954
@@ -47321,10 +47117,6 @@ PrefabInstance:
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 3100864790316327415, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 176b9de4f32dc445d85f604b1767b916, type: 3}
-    - target: {fileID: 3100864790316327415, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Yael and a friend at Purim, as a Muslim and a Jew, with A Sign that
         Reads "Peace" Written in Arabic and Hebrew
@@ -47355,10 +47147,6 @@ PrefabInstance:
       value: 0.7058824
       objectReference: {fileID: 0}
     - target: {fileID: 3100864790317521434, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 73c4ca63c051f4f5dac3a29cb0d8f1de, type: 3}
-    - target: {fileID: 3100864790317521434, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Rays Very Special View of the Empire State Building
       objectReference: {fileID: 0}
@@ -47386,10 +47174,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 3100864790561692430, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 0a6585d9034e5400fac3a8c12f7fd0d0, type: 3}
     - target: {fileID: 3100864790561692430, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Yael as a Queen of the Night for Purim
@@ -47445,10 +47229,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 3100864792075826758, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 79a4ed4af571d4f51a353368f2687674, type: 3}
     - target: {fileID: 3100864792075826758, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Ruth Rosenwald's Mother's Grave Stone in Isreal
@@ -48439,10 +48219,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: JeDp08a-4
       objectReference: {fileID: 0}
-    - target: {fileID: 3392922661312768170, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 32126ab372876cf4f84eaf1b21be2ebf, type: 3}
     - target: {fileID: 3392922661312768170, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Jonathan (with His First Camera), His Mom, Brother and His Mom's Parents,
@@ -53011,10 +52787,6 @@ PrefabInstance:
       value: JeVp08a-2
       objectReference: {fileID: 0}
     - target: {fileID: 4767576730252606981, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 32126ab372876cf4f84eaf1b21be2ebf, type: 3}
-    - target: {fileID: 4767576730252606981, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Zephyr Kai and Kea'Lani Zaire Walking by the Beach, Probably Pacifica;
         May 3rd, 2014
@@ -53568,10 +53340,6 @@ PrefabInstance:
       value: 0.026
       objectReference: {fileID: 0}
     - target: {fileID: 5186652120482507430, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 86357f05d187641ea94c10da2372b708, type: 3}
-    - target: {fileID: 5186652120482507430, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Rockets of Desire Paying Off for Ray
       objectReference: {fileID: 0}
@@ -53604,10 +53372,6 @@ PrefabInstance:
       value: 0.7058824
       objectReference: {fileID: 0}
     - target: {fileID: 5186652120572824720, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: fecd34896a91f4a7abc77c4dffd8441c, type: 3}
-    - target: {fileID: 5186652120572824720, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Sailor, Irving on a Stop Over in Hilo, Hawaii, 1946. (Around Noon)
       objectReference: {fileID: 0}
@@ -53639,10 +53403,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 5186652120595248330, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: c33b8b32b13d0486589c3848a606f21e, type: 3}
     - target: {fileID: 5186652120595248330, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Ray at Coney Island with His friend S.C.
@@ -53682,10 +53442,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 5186652120871946889, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: e6b36ab72b9834618a986637a9d177d1, type: 3}
     - target: {fileID: 5186652120871946889, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Jonathan on the "Bimah" (of the Congregation Anshai Sfard), Peabody,
@@ -53760,10 +53516,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 5186652121821790268, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: c8a84cd3b2b784316bd403e222c5bf8e, type: 3}
     - target: {fileID: 5186652121821790268, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Irene on Her Wedding Day, February 8, 1948
@@ -56111,10 +55863,6 @@ PrefabInstance:
       value: 0.7058824
       objectReference: {fileID: 0}
     - target: {fileID: 5862467025868411091, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: dfa012af530a543d2926db983502b5cc, type: 3}
-    - target: {fileID: 5862467025868411091, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Lee's Graduation from Hebrew School Celebrated by Jonathan, Irene and
         Reva 1967
@@ -56402,10 +56150,6 @@ PrefabInstance:
       value: 0.026
       objectReference: {fileID: 0}
     - target: {fileID: 6041696621783948717, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 32126ab372876cf4f84eaf1b21be2ebf, type: 3}
-    - target: {fileID: 6041696621783948717, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Ray's Imaginary Backyard
       objectReference: {fileID: 0}
@@ -56510,10 +56254,6 @@ PrefabInstance:
       value: 0.9
       objectReference: {fileID: 0}
     - target: {fileID: 6223682444755214868, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 8a1bd2f366fa74e50b364955afceba92, type: 3}
-    - target: {fileID: 6223682444755214868, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Ray on His Very First Date
       objectReference: {fileID: 0}
@@ -56541,10 +56281,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 6223682445055653101, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: cc1f2cd5ae1fe4261acb2e5662042601, type: 3}
     - target: {fileID: 6223682445055653101, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Ray's View of the Neighbor's Back Yard from his Apartment Where He Grew
@@ -56579,10 +56315,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 6223682445450426436, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: cc83c80e12db84b70aab766bf69f4862, type: 3}
     - target: {fileID: 6223682445450426436, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: David Reading The Jewish Daily (at age 60), New York City, 1950
@@ -59155,10 +58887,6 @@ PrefabInstance:
       propertyPath: onClickedViewButton.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
-    - target: {fileID: 7694438188405138798, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 32126ab372876cf4f84eaf1b21be2ebf, type: 3}
     - target: {fileID: 7694438188405138798, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: First Time in San Fransisco (Ethan, Raphael, and Jonas at Fisherman's
@@ -62453,10 +62181,6 @@ PrefabInstance:
       value: JeVp10a-2
       objectReference: {fileID: 0}
     - target: {fileID: 8348808787083655653, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: d375bf44c8e4b40f387809bb8c4e39e4, type: 3}
-    - target: {fileID: 8348808787083655653, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Ray's Very Special Way of Using His Fingertips to Find the Beauty in
         Life on the Surface of Things
@@ -62504,10 +62228,6 @@ PrefabInstance:
       value: 0.7058824
       objectReference: {fileID: 0}
     - target: {fileID: 8348808787357259970, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 7eac7b773895d4711866fb1e89822e79, type: 3}
-    - target: {fileID: 8348808787357259970, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Ray at Camp Loyaltown
       objectReference: {fileID: 0}
@@ -62553,10 +62273,6 @@ PrefabInstance:
       value: 0.7058824
       objectReference: {fileID: 0}
     - target: {fileID: 8348808787636039210, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 14a4fb03c2804408fa35f0eb72403e85, type: 3}
-    - target: {fileID: 8348808787636039210, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Ray's New Younger Sister, Yetta, c. 1943
       objectReference: {fileID: 0}
@@ -62583,10 +62299,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 8348808788177458684, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 680c8769c4a064a898783178ebb797ef, type: 3}
     - target: {fileID: 8348808788177458684, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Ray's Sister, Yetta, I'm Guessing at Age 5
@@ -62620,10 +62332,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 8348808788337142384, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: ff38d39dbfd91486aa280902569272b8, type: 3}
     - target: {fileID: 8348808788337142384, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Yetta with Her Aunt Ethel
@@ -63118,10 +62826,6 @@ PrefabInstance:
       value: 0.1882353
       objectReference: {fileID: 0}
     - target: {fileID: 8912169429768989905, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 9e8ead21d0a6d4c6cb122ee6d1f4f6bc, type: 3}
-    - target: {fileID: 8912169429768989905, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Some Like It Hot | Ray's Aunt's Dancing Instructor (or Someone Like
         That) | Hot Tamale
@@ -63146,10 +62850,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 8912169429769911450, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: cccc73ee9efbe4d5389158a9fb0300b4, type: 3}
     - target: {fileID: 8912169429769911450, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: URI/IRU [Uri Seeing Himself Reflected in You and Vis Versa (If You Please)]
@@ -63224,10 +62924,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 8912169430360392089, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 4c7cc7c1590b74a249703c385b15d01b, type: 3}
     - target: {fileID: 8912169430360392089, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Irene's grandfather, Moses Bookspan, As Part of Her Wedding Procession,
@@ -63505,10 +63201,6 @@ PrefabInstance:
       value: 0.026
       objectReference: {fileID: 0}
     - target: {fileID: 9200211308750635434, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: a429dd6bf8ee24ffca890e4eb087d543, type: 3}
-    - target: {fileID: 9200211308750635434, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Jonathan and Lee in the Garden on Rosh Hashanah
       objectReference: {fileID: 0}
@@ -63574,10 +63266,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 9200211309429070842, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 784819a1f692a4dcaa5d4319a5e1368d, type: 3}
     - target: {fileID: 9200211309429070842, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Irving Feeding His Newborn Granddaughter, Ellen Oct. 2000
@@ -99490,7 +99178,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   audioSource: {fileID: 1673526886}
   paintingView: {fileID: 1794477818}
+  paintingAudio: {fileID: 11400000, guid: 88521a4341e74a9ea47665b3128b05c9, type: 2}
   narration: {fileID: 710000000000000099}
+  tourNavigation: {fileID: 0}
   settings: {fileID: 710000000000000110}
 --- !u!4 &846923787
 Transform:
@@ -101133,7 +100823,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &932380695
 RectTransform:
   m_ObjectHideFlags: 0
@@ -102288,7 +101978,8 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1551225844}
   m_Father: {fileID: 932380695}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0.5}
@@ -102444,7 +102135,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: e6c2b88556a979b4693f955f1d4db5ce, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 0f9a44cb28efea4419ae3d678a0a904b, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -102988,7 +102679,8 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 2030354824}
   m_Father: {fileID: 932380695}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
@@ -103156,7 +102848,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 6eed4c75e5fe8da4aad107fb7529dbb1, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 0f9a44cb28efea4419ae3d678a0a904b, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -139874,6 +139566,145 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5944510903610548991, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
   m_PrefabInstance: {fileID: 1550876727}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1551225843
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1551225844}
+  - component: {fileID: 1551225846}
+  - component: {fileID: 1551225845}
+  m_Layer: 0
+  m_Name: Text (TMP)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1551225844
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1551225843}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 989223701}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1551225845
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1551225843}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: 'Guided Tour
+
+    ---------
+
+    Great for first-time vistors. Use arrow
+    buttons to progress.'
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 45
+  m_fontSizeBase: 36
+  m_fontWeight: 400
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 18
+  m_fontSizeMax: 45
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_enableWordWrapping: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 1
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &1551225846
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1551225843}
+  m_CullTransparentMesh: 1
 --- !u!1 &1552948865
 GameObject:
   m_ObjectHideFlags: 0
@@ -146990,10 +146821,6 @@ PrefabInstance:
       value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 242831049022734034, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 3725c97b5e821c549a97be2b20473f7c, type: 3}
-    - target: {fileID: 242831049022734034, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Shelley's Sister on Easter Morning
       objectReference: {fileID: 0}
@@ -147756,10 +147583,6 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2800000, guid: 96df5491efd01cc46978dcaa6dca16ad, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[0].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 61609fb4bd7efa6479310b0f764b3f39, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[0].paintingInfo
       value: 
       objectReference: {fileID: 0}
@@ -147768,25 +147591,13 @@ PrefabInstance:
       value: Hideki's Grandfather's View of the Pacific Ocrean from SF
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[1].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 61609fb4bd7efa6479310b0f764b3f39, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[1].paintingName
       value: Shelley's Grandmom's Backyard, Chicago
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[2].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 61609fb4bd7efa6479310b0f764b3f39, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[2].paintingName
       value: Leslie at Yosemite with Friends
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[3].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 61609fb4bd7efa6479310b0f764b3f39, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[3].paintingName
       value: Scott's Corn Field in the Backyard, South Bend
@@ -147940,33 +147751,17 @@ PrefabInstance:
       value: Scott before Christmas Tree
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[36].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 0d278485dd6777a40a0a2baada9aaab7, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[36].paintingName
       value: Hideki as Boy Scout
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[37].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 0d278485dd6777a40a0a2baada9aaab7, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[37].paintingName
       value: Shelley's Son, James, 4 Years Old
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[38].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 0d278485dd6777a40a0a2baada9aaab7, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[38].paintingName
       value: Leslie's Third Grade School Portrait
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[39].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 0d278485dd6777a40a0a2baada9aaab7, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[39].paintingName
       value: Scott With His New Bike
@@ -147976,81 +147771,41 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 21300000, guid: 8cc06165a5659324c9701bcf8ea40110, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[40].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 981a2f63338494649b4670768ecfc6b0, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[40].paintingName
       value: Hideki's Sister, Koko, with Several Beauticians Behind Bar
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[41].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 981a2f63338494649b4670768ecfc6b0, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[41].paintingName
       value: Shelley in Her Favorite Dress, Third Grade
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[42].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 981a2f63338494649b4670768ecfc6b0, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[42].paintingName
       value: Leslie's Classmate in Grammer School
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[43].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 981a2f63338494649b4670768ecfc6b0, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[43].paintingName
       value: Scott's Sister, Patricia Ann with Her New Doll
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[44].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 5340b4a6fec88ce4d839ce1c93a238c3, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[44].paintingName
       value: Hideki's Sister, Joko, on Her ROO" Day Birthday
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[45].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 5340b4a6fec88ce4d839ce1c93a238c3, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[45].paintingName
       value: Shelley's Son's (James') Baby Portrait
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[46].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 5340b4a6fec88ce4d839ce1c93a238c3, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[46].paintingName
       value: Leslie on the Back Porch
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[47].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 5340b4a6fec88ce4d839ce1c93a238c3, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[47].paintingName
       value: Scott at 9 Months Old
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[48].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 3725c97b5e821c549a97be2b20473f7c, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[48].paintingName
       value: Hideki's mom's students in front of the family home/'Star' Beauty Salon
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[49].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 3725c97b5e821c549a97be2b20473f7c, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[49].paintingName
       value: A Neighbor in Front of Shelley's Grandmom's Home
@@ -148060,57 +147815,29 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 21300000, guid: a55fac30fbb95ad4699e3d9c1861ec15, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[50].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 3725c97b5e821c549a97be2b20473f7c, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[50].paintingName
       value: Leslie's Home, South Central Los Angeles
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[51].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 3725c97b5e821c549a97be2b20473f7c, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[51].paintingName
       value: Scott's Family's Home, South Bend 1945
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[52].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 3725c97b5e821c549a97be2b20473f7c, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[52].paintingName
       value: Hideki's Sister, Joko, Next to the Family Car
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[53].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 3725c97b5e821c549a97be2b20473f7c, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[53].paintingName
       value: Shelley's Sister on Easter Morning
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[54].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 3725c97b5e821c549a97be2b20473f7c, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[54].paintingName
       value: Fictional Sister for Leslie
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[55].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 3725c97b5e821c549a97be2b20473f7c, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[55].paintingName
       value: Scott's Sister, Patricia Ann before the Christmas Tree
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[56].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 13fea0e584a0407428f514f897929344, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[56].paintingName
       value: Leslie at a SF Street Fair
@@ -148164,17 +147891,9 @@ PrefabInstance:
       value: Scott's Dad's View of the Statue of Liberty
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[68].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 97bf89c072b4e564c83a1dc08e87b980, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[68].paintingName
       value: Scott's Dad's Troop in the Army
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[69].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: d10aca6207ead3644be8b77d6c81c9e4, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[69].paintingName
       value: Hideki's Ancestor's Tomb
@@ -148184,65 +147903,33 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 21300000, guid: ac3d2bfaa3488b74382ce98df056fdd7, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[70].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 807af4e70fb9a1343b20801c5c1cbd82, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[70].paintingName
       value: Leslie at One of His Art Openings
-      objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[71].paintingClip
-      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[71].paintingName
       value: HEIDI on the Mountain with Her Pet Goat
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[72].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: c4cba38a80024d947ae0dfcbc6151979, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[72].paintingName
       value: Shelley's Sister's View Crossing The Golden Gate Bridge
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[73].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: bdea5bf16094a69489176c76e4b20e96, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[73].paintingName
       value: Shelley's First Christmas with James
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[74].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 717d89c60533fb64fbda56b354834aad, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[74].paintingName
       value: Shelley Reflected in a Pool by Moonlight
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[75].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 3d2c6245d85f9f340804916315fc7151, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[75].paintingName
       value: Shelley's Sister at Her High School Graduation
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[76].paintingClip
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[76].paintingName
       value: Shelley with Friends at The Bay to Breakers
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[77].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 91616325538a0a24891489351b061e86, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[77].paintingName
       value: You, The Viewer
@@ -149288,10 +148975,6 @@ PrefabInstance:
       value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 846440132786113077, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 3725c97b5e821c549a97be2b20473f7c, type: 3}
-    - target: {fileID: 846440132786113077, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Leslie's Home, South Central Los Angeles
       objectReference: {fileID: 0}
@@ -149479,10 +149162,6 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: 0.026
       objectReference: {fileID: 0}
-    - target: {fileID: 1032528071112895588, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 13fea0e584a0407428f514f897929344, type: 3}
     - target: {fileID: 1032528071112895588, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Leslie at a SF Street Fair
@@ -149800,10 +149479,6 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2800000, guid: 8d2951409178540458f874c28034b76d, type: 3}
     - target: {fileID: 1086092524502666466, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 0d278485dd6777a40a0a2baada9aaab7, type: 3}
-    - target: {fileID: 1086092524502666466, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Leslie's Third Grade School Portrait
       objectReference: {fileID: 0}
@@ -149889,10 +149564,6 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2800000, guid: c48d0d83923caa247b82e83cca0c7028, type: 3}
     - target: {fileID: 1086092525557358843, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 981a2f63338494649b4670768ecfc6b0, type: 3}
-    - target: {fileID: 1086092525557358843, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Leslie's Classmate in Grammer School
       objectReference: {fileID: 0}
@@ -149932,10 +149603,6 @@ PrefabInstance:
       propertyPath: currentSphereType
       value: 5
       objectReference: {fileID: 0}
-    - target: {fileID: 1086092526097734445, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 5340b4a6fec88ce4d839ce1c93a238c3, type: 3}
     - target: {fileID: 1086092526097734445, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Leslie on the Back Porch
@@ -154525,10 +154192,6 @@ PrefabInstance:
       value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 2394660717285431033, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 3725c97b5e821c549a97be2b20473f7c, type: 3}
-    - target: {fileID: 2394660717285431033, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Scott's Family's Home, South Bend 1945
       objectReference: {fileID: 0}
@@ -158489,10 +158152,6 @@ PrefabInstance:
       value: 0.7058824
       objectReference: {fileID: 0}
     - target: {fileID: 3100864790317521434, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: c4cba38a80024d947ae0dfcbc6151979, type: 3}
-    - target: {fileID: 3100864790317521434, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Shelley's Sister's View Crossing The Golden Gate Bridge
       objectReference: {fileID: 0}
@@ -158512,10 +158171,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 3100864790546615109, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 91616325538a0a24891489351b061e86, type: 3}
     - target: {fileID: 3100864790546615109, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: You, The Viewer
@@ -158576,10 +158231,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 3100864792075826758, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: d10aca6207ead3644be8b77d6c81c9e4, type: 3}
     - target: {fileID: 3100864792075826758, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Hideki's Ancestor's Tomb
@@ -159612,10 +159263,6 @@ PrefabInstance:
       propertyPath: paintingImage
       value: 
       objectReference: {fileID: 2800000, guid: 8cc06165a5659324c9701bcf8ea40110, type: 3}
-    - target: {fileID: 3392922661312768170, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 61609fb4bd7efa6479310b0f764b3f39, type: 3}
     - target: {fileID: 3392922661312768170, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Leslie at Yosemite with Friends
@@ -164261,10 +163908,6 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2800000, guid: 2f0eab86c801cb7479554a9246b04c48, type: 3}
     - target: {fileID: 4767576730252606981, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 61609fb4bd7efa6479310b0f764b3f39, type: 3}
-    - target: {fileID: 4767576730252606981, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingInfo
       value: 
       objectReference: {fileID: 0}
@@ -164849,10 +164492,6 @@ PrefabInstance:
       value: 0.7058824
       objectReference: {fileID: 0}
     - target: {fileID: 5186652120572824720, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 97bf89c072b4e564c83a1dc08e87b980, type: 3}
-    - target: {fileID: 5186652120572824720, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Scott's Dad's Troop in the Army
       objectReference: {fileID: 0}
@@ -164892,10 +164531,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 5186652120871946889, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 3d2c6245d85f9f340804916315fc7151, type: 3}
     - target: {fileID: 5186652120871946889, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Shelley's Sister at Her High School Graduation
@@ -164956,10 +164591,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 5186652121821790268, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 717d89c60533fb64fbda56b354834aad, type: 3}
     - target: {fileID: 5186652121821790268, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Shelley Reflected in a Pool by Moonlight
@@ -165061,10 +164692,6 @@ PrefabInstance:
       value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 5389863762452682473, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 5340b4a6fec88ce4d839ce1c93a238c3, type: 3}
-    - target: {fileID: 5389863762452682473, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Scott at 9 Months Old
       objectReference: {fileID: 0}
@@ -165092,10 +164719,6 @@ PrefabInstance:
       propertyPath: paintingImage
       value: 
       objectReference: {fileID: 2800000, guid: 163d499659bf68b47a58810a27db9e78, type: 3}
-    - target: {fileID: 5389863762992868671, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 981a2f63338494649b4670768ecfc6b0, type: 3}
     - target: {fileID: 5389863762992868671, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Scott's Sister, Patricia Ann with Her New Doll
@@ -165153,10 +164776,6 @@ PrefabInstance:
       propertyPath: paintingImage
       value: 
       objectReference: {fileID: 2800000, guid: 611ba21c65d4dd949894deeb78d413f4, type: 3}
-    - target: {fileID: 5389863764047511846, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 0d278485dd6777a40a0a2baada9aaab7, type: 3}
     - target: {fileID: 5389863764047511846, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Scott With His New Bike
@@ -166942,10 +166561,6 @@ PrefabInstance:
       value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 5583458471705789813, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 3725c97b5e821c549a97be2b20473f7c, type: 3}
-    - target: {fileID: 5583458471705789813, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Scott's Sister, Patricia Ann before the Christmas Tree
       objectReference: {fileID: 0}
@@ -167430,10 +167045,6 @@ PrefabInstance:
       value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 5796141916458024023, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 3725c97b5e821c549a97be2b20473f7c, type: 3}
-    - target: {fileID: 5796141916458024023, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Hideki's mom's students in front of the family home/'Star' Beauty Salon
       objectReference: {fileID: 0}
@@ -167790,10 +167401,6 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2800000, guid: 091df98c064829941a568633ff004330, type: 3}
     - target: {fileID: 6041696621783948717, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 61609fb4bd7efa6479310b0f764b3f39, type: 3}
-    - target: {fileID: 6041696621783948717, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Shelley's Grandmom's Backyard, Chicago
       objectReference: {fileID: 0}
@@ -167961,10 +167568,6 @@ PrefabInstance:
       propertyPath: currentSphereType
       value: 6
       objectReference: {fileID: 0}
-    - target: {fileID: 6223682445055653101, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 3725c97b5e821c549a97be2b20473f7c, type: 3}
     - target: {fileID: 6223682445055653101, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: A Neighbor in Front of Shelley's Grandmom's Home
@@ -168743,10 +168346,6 @@ PrefabInstance:
       value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 6800704484539867121, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 3725c97b5e821c549a97be2b20473f7c, type: 3}
-    - target: {fileID: 6800704484539867121, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Hideki's Sister, Joko, Next to the Family Car
       objectReference: {fileID: 0}
@@ -168951,10 +168550,6 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2800000, guid: 6eb7d7385ffa74a4a9c234b67feb9c12, type: 3}
     - target: {fileID: 7074402450781369940, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 981a2f63338494649b4670768ecfc6b0, type: 3}
-    - target: {fileID: 7074402450781369940, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Hideki's Sister, Koko, with Several Beauticians Behind Bar
       objectReference: {fileID: 0}
@@ -169024,10 +168619,6 @@ PrefabInstance:
       value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 7074402451313872258, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 5340b4a6fec88ce4d839ce1c93a238c3, type: 3}
-    - target: {fileID: 7074402451313872258, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Hideki's Sister, Joko, on Her ROO" Day Birthday
       objectReference: {fileID: 0}
@@ -169080,10 +168671,6 @@ PrefabInstance:
       propertyPath: paintingImage
       value: 
       objectReference: {fileID: 2800000, guid: d889859e18d89664a9fd52ea5d6a9f89, type: 3}
-    - target: {fileID: 7074402451834804813, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 0d278485dd6777a40a0a2baada9aaab7, type: 3}
     - target: {fileID: 7074402451834804813, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Hideki as Boy Scout
@@ -170756,10 +170343,6 @@ PrefabInstance:
       propertyPath: paintingImage
       value: 
       objectReference: {fileID: 2800000, guid: 52d96e35ead60474e99bd2b0d401639c, type: 3}
-    - target: {fileID: 7694438188405138798, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 61609fb4bd7efa6479310b0f764b3f39, type: 3}
     - target: {fileID: 7694438188405138798, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Scott's Corn Field in the Backyard, South Bend
@@ -174093,10 +173676,6 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2800000, guid: 7f662d14918d9bf4aa4dd6ad268b37fc, type: 3}
     - target: {fileID: 8348808787083655653, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 0d278485dd6777a40a0a2baada9aaab7, type: 3}
-    - target: {fileID: 8348808787083655653, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Shelley's Son, James, 4 Years Old
       objectReference: {fileID: 0}
@@ -174157,10 +173736,6 @@ PrefabInstance:
       value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 8348808787636039210, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 5340b4a6fec88ce4d839ce1c93a238c3, type: 3}
-    - target: {fileID: 8348808787636039210, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Shelley's Son's (James') Baby Portrait
       objectReference: {fileID: 0}
@@ -174188,10 +173763,6 @@ PrefabInstance:
       propertyPath: paintingImage
       value: 
       objectReference: {fileID: 2800000, guid: d7e92dd4b293f474aafc5d6c22159632, type: 3}
-    - target: {fileID: 8348808788177458684, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 981a2f63338494649b4670768ecfc6b0, type: 3}
     - target: {fileID: 8348808788177458684, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Shelley in Her Favorite Dress, Third Grade
@@ -174786,10 +174357,6 @@ PrefabInstance:
       value: 0.7058824
       objectReference: {fileID: 0}
     - target: {fileID: 8912169430010156584, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 807af4e70fb9a1343b20801c5c1cbd82, type: 3}
-    - target: {fileID: 8912169430010156584, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Leslie at One of His Art Openings
       objectReference: {fileID: 0}
@@ -174809,10 +174376,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 8912169430011588037, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: bdea5bf16094a69489176c76e4b20e96, type: 3}
     - target: {fileID: 8912169430011588037, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Shelley's First Christmas with James
@@ -175181,10 +174744,6 @@ PrefabInstance:
       propertyPath: currentSphereType
       value: 6
       objectReference: {fileID: 0}
-    - target: {fileID: 9200211308983965523, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 3725c97b5e821c549a97be2b20473f7c, type: 3}
     - target: {fileID: 9200211308983965523, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Fictional Sister for Leslie
@@ -180014,10 +179573,6 @@ PrefabInstance:
       value: MuDp10c-2
       objectReference: {fileID: 0}
     - target: {fileID: 242831048443376251, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 784819a1f692a4dcaa5d4319a5e1368d, type: 3}
-    - target: {fileID: 242831048443376251, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Zayd, a "Sky's-The-Limit" Kind of Father [AL-WAYS("AT HOME")] with His
         Family at Their Eid-Ul-Firt Celebration
@@ -180050,10 +179605,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 242831048855463979, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: a429dd6bf8ee24ffca890e4eb087d543, type: 3}
     - target: {fileID: 242831048855463979, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Ali After Receiving an Award for Best Essay
@@ -180400,34 +179951,18 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[0].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 32126ab372876cf4f84eaf1b21be2ebf, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[0].paintingName
       value: Biaye family including sister-in-law Fatou Sadio on the far left and
         Patience in East Legon, Accra, Ghana 2001.
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[1].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 32126ab372876cf4f84eaf1b21be2ebf, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[1].paintingName
       value: "Mona Turning the Jump Rope for Two of Her Children in Their \u201CBackyard\u201D"
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[2].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 32126ab372876cf4f84eaf1b21be2ebf, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[2].paintingName
       value: "Backyard of Salma\u2019s family home in Bethlehem"
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[3].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 32126ab372876cf4f84eaf1b21be2ebf, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[3].paintingName
       value: "Souleiman and Doaa\u2019s Muhammad in the Backyard/Heidi\u2019s Atom"
@@ -180438,10 +179973,6 @@ PrefabInstance:
         Patience in East Legon, Accra, Ghana 2001
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[5].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: cc83c80e12db84b70aab766bf69f4862, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[5].paintingName
       value: Zayd at Ocean Beach with Two of His Children, Sabreen and Ali
       objectReference: {fileID: 0}
@@ -180450,10 +179981,6 @@ PrefabInstance:
       value: Alam and Salma
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[7].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: cc83c80e12db84b70aab766bf69f4862, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[7].paintingName
       value: The Day Muhammad Was Born, Burlingame, CA, September 26, 2002
       objectReference: {fileID: 0}
@@ -180461,10 +179988,6 @@ PrefabInstance:
       propertyPath: paintingData.Array.data[8].paintingName
       value: Ismaila's Dad, Salif Biaye, Retired Principle, 1998 Dakar Senegal
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[9].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 784819a1f692a4dcaa5d4319a5e1368d, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[9].paintingName
       value: Zayd, a "Sky's-The-Limit" Kind of Father [AL-WAYS("AT HOME")] with His
@@ -180479,10 +180002,6 @@ PrefabInstance:
       value: Salma's Husband, Alam
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[11].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 784819a1f692a4dcaa5d4319a5e1368d, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[11].paintingName
       value: Ibrahim with Daba (Dad) Going to Eid (A Holiday Celebration) at the
         End of Ramadan, 2003
@@ -180492,10 +180011,6 @@ PrefabInstance:
       value: Biaye Family in Backyard, East Legon, Accra, Ghana
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[13].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: dfa012af530a543d2926db983502b5cc, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[13].paintingName
       value: Mona as the Focal Point of Shadi's First Birthday Party
       objectReference: {fileID: 0}
@@ -180503,10 +180018,6 @@ PrefabInstance:
       propertyPath: paintingData.Array.data[14].paintingName
       value: Shirin's Second Birthday
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[15].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: dfa012af530a543d2926db983502b5cc, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[15].paintingName
       value: 'Doaa with Her Sons: Muhammad Held in His First Loving Red Sea with
@@ -180537,10 +180048,6 @@ PrefabInstance:
       value: Ismaila, Dad Salif, and Grandfather Abdoulaye Tombon Biaye, circa 1960
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[21].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 7eac7b773895d4711866fb1e89822e79, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[21].paintingName
       value: Hamza and Ali Ready to Play Soccer
       objectReference: {fileID: 0}
@@ -180548,10 +180055,6 @@ PrefabInstance:
       propertyPath: paintingData.Array.data[22].paintingName
       value: Three Wise Boys
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[23].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 7eac7b773895d4711866fb1e89822e79, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[23].paintingName
       value: Ibrahim Enjoying the Company of His New Brother, Muhammad
@@ -180561,10 +180064,6 @@ PrefabInstance:
       value: The Biaye Girls, East Cantonments, Ghana 2000
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[25].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: ff38d39dbfd91486aa280902569272b8, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[25].paintingName
       value: Mona and Her Oldest Daughter, Lila
       objectReference: {fileID: 0}
@@ -180573,10 +180072,6 @@ PrefabInstance:
       value: Salma's Birthday Party
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[27].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: ff38d39dbfd91486aa280902569272b8, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[27].paintingName
       value: Doaa and Her Mother-In-Law, Hikmat
       objectReference: {fileID: 0}
@@ -180584,10 +180079,6 @@ PrefabInstance:
       propertyPath: paintingData.Array.data[28].paintingName
       value: 12 year old cyclist, Josephine, East Legon, Ghana
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[29].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 8a1bd2f366fa74e50b364955afceba92, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[29].paintingName
       value: Lila, in the Living Room Before a Tapestry of Mecca
@@ -180601,10 +180092,6 @@ PrefabInstance:
       value: Young Shirin Dreaming
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[31].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 8a1bd2f366fa74e50b364955afceba92, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[31].paintingName
       value: Doaa and Souleiman Happily Suspended in the Incompleteness of Their
         Young Love On Their Wedding Day, Lebanon, 1990
@@ -180614,10 +180101,6 @@ PrefabInstance:
       value: Mr. Biaye and his son Karim on Korite, Eid 2000, Accra, Ghana
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[33].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: a429dd6bf8ee24ffca890e4eb087d543, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[33].paintingName
       value: Ali After Receiving an Award for Best Essay
       objectReference: {fileID: 0}
@@ -180625,10 +180108,6 @@ PrefabInstance:
       propertyPath: paintingData.Array.data[34].paintingName
       value: Samad in a Jacket
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[35].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: a429dd6bf8ee24ffca890e4eb087d543, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[35].paintingName
       value: Ibrahim (Age 5) Off to Celebrate Eid in New Clothes and Shoes, A Tradition
@@ -180639,10 +180118,6 @@ PrefabInstance:
       value: Karim Biaye at 10 in Accra, Ghana
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[37].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: d375bf44c8e4b40f387809bb8c4e39e4, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[37].paintingName
       value: Shadi (as Indra-the Blue Boy) at the Shopping Mall in the Presence of
         Shoes (All Souls)
@@ -180651,10 +180126,6 @@ PrefabInstance:
       propertyPath: paintingData.Array.data[38].paintingName
       value: Little Samad as Policeman
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[39].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: d375bf44c8e4b40f387809bb8c4e39e4, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[39].paintingName
       value: Ibrahim after the Bath in His FAVORITE Bathrobe
@@ -180668,10 +180139,6 @@ PrefabInstance:
       value: Josephine Biaye at 11 in Accra, Ghana
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[41].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 680c8769c4a064a898783178ebb797ef, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[41].paintingName
       value: Sabreen with Ali Reflecting on the Piano
       objectReference: {fileID: 0}
@@ -180679,10 +180146,6 @@ PrefabInstance:
       propertyPath: paintingData.Array.data[42].paintingName
       value: Shirin's First Snow in Tehran
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[43].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 680c8769c4a064a898783178ebb797ef, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[43].paintingName
       value: Doaa in the California Sierra Mountains Near Lake Davis
@@ -180693,10 +180156,6 @@ PrefabInstance:
         California
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[45].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 14a4fb03c2804408fa35f0eb72403e85, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[45].paintingName
       value: Ali as an Infant Sleeping Without a Care in a Bed of Flowers
       objectReference: {fileID: 0}
@@ -180705,10 +180164,6 @@ PrefabInstance:
       value: Salma's Baby!
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[47].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 14a4fb03c2804408fa35f0eb72403e85, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[47].paintingName
       value: Ibrahim (All Snug and Happy) Smiling His First Smile for the Camera
       objectReference: {fileID: 0}
@@ -180716,10 +180171,6 @@ PrefabInstance:
       propertyPath: paintingData.Array.data[48].paintingName
       value: Biaye Family in front yard, East Legon, Accra, Ghana
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[49].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: cc1f2cd5ae1fe4261acb2e5662042601, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[49].paintingName
       value: 'Mona and Zayd''s Children, from tallest to shortest: Lila, Hamza, Sabreen,
@@ -180733,10 +180184,6 @@ PrefabInstance:
       propertyPath: paintingData.Array.data[50].paintingName
       value: Salma's Family Bethlehem Home
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[51].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: cc1f2cd5ae1fe4261acb2e5662042601, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[51].paintingName
       value: Souleiman In The City He Loves
@@ -180759,10 +180206,6 @@ PrefabInstance:
       value: Doaa At Her Sister's Wedding to Souleiman's Brother, Kamal, Lebannon
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[56].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 3e82c826deb4d471ca6639c67d61e18a, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[56].paintingName
       value: Ali with His Family at His Graduation from High School, 1999
       objectReference: {fileID: 0}
@@ -180774,10 +180217,6 @@ PrefabInstance:
       propertyPath: paintingData.Array.data[58].paintingName
       value: Stranger in Paradise as a High Priestess
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[59].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 5cf53211ae3eb4d20a6aa91e41b1605f, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[59].paintingName
       value: Sabreen with Her Maternal Grandmother
@@ -180799,10 +180238,6 @@ PrefabInstance:
       propertyPath: paintingData.Array.data[5].paintingImage
       value: 
       objectReference: {fileID: 21300000, guid: c119a53b05a66a74296173b9c62c7453, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[60].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 77d2cfc246ade4d37ae8743f8aeffcb5, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[60].paintingName
       value: Zayd Outside His Family Home in San Francisco
@@ -180838,10 +180273,6 @@ PrefabInstance:
       value: Himself in the Joy of His Own Conception
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[68].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: a6dcfc4d972364015924825961a73448, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[68].paintingName
       value: 'The Hanged Man Revisited:'
       objectReference: {fileID: 0}
@@ -180859,10 +180290,6 @@ PrefabInstance:
       value: Ismaila Biaye in Sacred Garden in 2002 in Ouidah, Benin
       objectReference: {fileID: 0}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[71].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 1b592fd1704d540aa9ceae50a15de12a, type: 3}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[71].paintingName
       value: Ibrahim at his Favorite Place, Six Flags!
       objectReference: {fileID: 0}
@@ -180870,10 +180297,6 @@ PrefabInstance:
       propertyPath: paintingData.Array.data[72].paintingName
       value: Family Friend observed by Ram, Dakar, Senegal
       objectReference: {fileID: 0}
-    - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.Array.data[73].paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: b42ae2665308a47a4bea263334759e10, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[73].paintingName
       value: Shadi's First Day in Paradise...
@@ -182330,10 +181753,6 @@ PrefabInstance:
       value: 0.9
       objectReference: {fileID: 0}
     - target: {fileID: 917173388758904331, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: dfa012af530a543d2926db983502b5cc, type: 3}
-    - target: {fileID: 917173388758904331, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Mona as the Focal Point of Shadi's First Birthday Party
       objectReference: {fileID: 0}
@@ -182431,10 +181850,6 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: 0.026
       objectReference: {fileID: 0}
-    - target: {fileID: 1032528071112895588, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 3e82c826deb4d471ca6639c67d61e18a, type: 3}
     - target: {fileID: 1032528071112895588, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Ali with His Family at His Graduation from High School, 1999
@@ -187292,10 +186707,6 @@ PrefabInstance:
       value: MuVp03c-4
       objectReference: {fileID: 0}
     - target: {fileID: 2394660717176887888, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: cc83c80e12db84b70aab766bf69f4862, type: 3}
-    - target: {fileID: 2394660717176887888, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: The Day Muhammad Was Born, Burlingame, CA, September 26, 2002
       objectReference: {fileID: 0}
@@ -187329,10 +186740,6 @@ PrefabInstance:
       value: 0.7058824
       objectReference: {fileID: 0}
     - target: {fileID: 2394660717285431033, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: cc1f2cd5ae1fe4261acb2e5662042601, type: 3}
-    - target: {fileID: 2394660717285431033, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Souleiman In The City He Loves
       objectReference: {fileID: 0}
@@ -187365,10 +186772,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 2394660717588971520, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 8a1bd2f366fa74e50b364955afceba92, type: 3}
     - target: {fileID: 2394660717588971520, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Doaa and Souleiman Happily Suspended in the Incompleteness of Their
@@ -191323,10 +190726,6 @@ PrefabInstance:
       value: 0.7058824
       objectReference: {fileID: 0}
     - target: {fileID: 3100864791659444309, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 77d2cfc246ade4d37ae8743f8aeffcb5, type: 3}
-    - target: {fileID: 3100864791659444309, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Zayd Outside His Family Home in San Francisco
       objectReference: {fileID: 0}
@@ -192336,10 +191735,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: MuDp08a-4
       objectReference: {fileID: 0}
-    - target: {fileID: 3392922661312768170, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 32126ab372876cf4f84eaf1b21be2ebf, type: 3}
     - target: {fileID: 3392922661312768170, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: "Backyard of Salma\u2019s family home in Bethlehem"
@@ -196885,10 +196280,6 @@ PrefabInstance:
       value: MuVp08a-2
       objectReference: {fileID: 0}
     - target: {fileID: 4767576730252606981, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 32126ab372876cf4f84eaf1b21be2ebf, type: 3}
-    - target: {fileID: 4767576730252606981, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Biaye family including sister-in-law Fatou Sadio on the far left and
         Patience in East Legon, Accra, Ghana 2001.
@@ -197463,10 +196854,6 @@ PrefabInstance:
       value: 0.7058824
       objectReference: {fileID: 0}
     - target: {fileID: 5186652120572824720, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: a6dcfc4d972364015924825961a73448, type: 3}
-    - target: {fileID: 5186652120572824720, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: 'The Hanged Man Revisited:'
       objectReference: {fileID: 0}
@@ -197561,10 +196948,6 @@ PrefabInstance:
       value: 0.7058824
       objectReference: {fileID: 0}
     - target: {fileID: 5186652121357007450, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 1b592fd1704d540aa9ceae50a15de12a, type: 3}
-    - target: {fileID: 5186652121357007450, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Ibrahim at his Favorite Place, Six Flags!
       objectReference: {fileID: 0}
@@ -197656,10 +197039,6 @@ PrefabInstance:
       value: MuDp02c-3
       objectReference: {fileID: 0}
     - target: {fileID: 5389863762452682473, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 14a4fb03c2804408fa35f0eb72403e85, type: 3}
-    - target: {fileID: 5389863762452682473, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Ibrahim (All Snug and Happy) Smiling His First Smile for the Camera
       objectReference: {fileID: 0}
@@ -197686,10 +197065,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 5389863762992868671, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 680c8769c4a064a898783178ebb797ef, type: 3}
     - target: {fileID: 5389863762992868671, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Doaa in the California Sierra Mountains Near Lake Davis
@@ -197724,10 +197099,6 @@ PrefabInstance:
       value: 0.7058824
       objectReference: {fileID: 0}
     - target: {fileID: 5389863763152474803, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: ff38d39dbfd91486aa280902569272b8, type: 3}
-    - target: {fileID: 5389863763152474803, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Doaa and Her Mother-In-Law, Hikmat
       objectReference: {fileID: 0}
@@ -197756,10 +197127,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 5389863764047511846, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: d375bf44c8e4b40f387809bb8c4e39e4, type: 3}
     - target: {fileID: 5389863764047511846, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Ibrahim after the Bath in His FAVORITE Bathrobe
@@ -197806,10 +197173,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 5389863764321132545, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 7eac7b773895d4711866fb1e89822e79, type: 3}
     - target: {fileID: 5389863764321132545, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Ibrahim Enjoying the Company of His New Brother, Muhammad
@@ -199605,10 +198968,6 @@ PrefabInstance:
       value: 0.7058824
       objectReference: {fileID: 0}
     - target: {fileID: 5583458472075400076, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: a429dd6bf8ee24ffca890e4eb087d543, type: 3}
-    - target: {fileID: 5583458472075400076, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Ibrahim (Age 5) Off to Celebrate Eid in New Clothes and Shoes, A Tradition
         of the Holiday
@@ -199641,10 +199000,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 5583458472502168028, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 784819a1f692a4dcaa5d4319a5e1368d, type: 3}
     - target: {fileID: 5583458472502168028, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Ibrahim with Daba (Dad) Going to Eid (A Holiday Celebration) at the
@@ -200344,10 +199699,6 @@ PrefabInstance:
       value: 0.026
       objectReference: {fileID: 0}
     - target: {fileID: 6041696621783948717, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 32126ab372876cf4f84eaf1b21be2ebf, type: 3}
-    - target: {fileID: 6041696621783948717, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: "Mona Turning the Jump Rope for Two of Her Children in Their \u201CBackyard\u201D"
       objectReference: {fileID: 0}
@@ -200452,10 +199803,6 @@ PrefabInstance:
       value: 0.9
       objectReference: {fileID: 0}
     - target: {fileID: 6223682444755214868, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 8a1bd2f366fa74e50b364955afceba92, type: 3}
-    - target: {fileID: 6223682444755214868, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Lila, in the Living Room Before a Tapestry of Mecca
       objectReference: {fileID: 0}
@@ -200483,10 +199830,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 6223682445055653101, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: cc1f2cd5ae1fe4261acb2e5662042601, type: 3}
     - target: {fileID: 6223682445055653101, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: 'Mona and Zayd''s Children, from tallest to shortest: Lila, Hamza, Sabreen,
@@ -200521,10 +199864,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 6223682445450426436, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: cc83c80e12db84b70aab766bf69f4862, type: 3}
     - target: {fileID: 6223682445450426436, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Zayd at Ocean Beach with Two of His Children, Sabreen and Ali
@@ -203097,10 +202436,6 @@ PrefabInstance:
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 7694438188405138798, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 32126ab372876cf4f84eaf1b21be2ebf, type: 3}
-    - target: {fileID: 7694438188405138798, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: "Souleiman and Doaa\u2019s Muhammad in the Backyard/Heidi\u2019s Atom"
       objectReference: {fileID: 0}
@@ -204540,10 +203875,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: MuVp06c-3
       objectReference: {fileID: 0}
-    - target: {fileID: 7974075910854483454, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 5cf53211ae3eb4d20a6aa91e41b1605f, type: 3}
     - target: {fileID: 7974075910854483454, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Sabreen with Her Maternal Grandmother
@@ -206391,10 +205722,6 @@ PrefabInstance:
       value: MuVp10a-2
       objectReference: {fileID: 0}
     - target: {fileID: 8348808787083655653, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: d375bf44c8e4b40f387809bb8c4e39e4, type: 3}
-    - target: {fileID: 8348808787083655653, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Shadi (as Indra-the Blue Boy) at the Shopping Mall in the Presence of
         Shoes (All Souls)
@@ -206442,10 +205769,6 @@ PrefabInstance:
       value: 0.7058824
       objectReference: {fileID: 0}
     - target: {fileID: 8348808787357259970, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 7eac7b773895d4711866fb1e89822e79, type: 3}
-    - target: {fileID: 8348808787357259970, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Hamza and Ali Ready to Play Soccer
       objectReference: {fileID: 0}
@@ -206491,10 +205814,6 @@ PrefabInstance:
       value: 0.7058824
       objectReference: {fileID: 0}
     - target: {fileID: 8348808787636039210, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 14a4fb03c2804408fa35f0eb72403e85, type: 3}
-    - target: {fileID: 8348808787636039210, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Ali as an Infant Sleeping Without a Care in a Bed of Flowers
       objectReference: {fileID: 0}
@@ -206521,10 +205840,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 8348808788177458684, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 680c8769c4a064a898783178ebb797ef, type: 3}
     - target: {fileID: 8348808788177458684, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Sabreen with Ali Reflecting on the Piano
@@ -206558,10 +205873,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 8348808788337142384, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: ff38d39dbfd91486aa280902569272b8, type: 3}
     - target: {fileID: 8348808788337142384, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Mona and Her Oldest Daughter, Lila
@@ -207124,10 +206435,6 @@ PrefabInstance:
       value: 0.7058824
       objectReference: {fileID: 0}
     - target: {fileID: 8912169430011588037, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: b42ae2665308a47a4bea263334759e10, type: 3}
-    - target: {fileID: 8912169430011588037, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: Shadi's First Day in Paradise...
       objectReference: {fileID: 0}
@@ -207205,10 +206512,6 @@ PrefabInstance:
       propertyPath: paintingData.paintingTextureColor.r
       value: 0.7058824
       objectReference: {fileID: 0}
-    - target: {fileID: 8925863293410298911, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
-      propertyPath: paintingData.paintingClip
-      value: 
-      objectReference: {fileID: 8300000, guid: dfa012af530a543d2926db983502b5cc, type: 3}
     - target: {fileID: 8925863293410298911, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingName
       value: 'Doaa with Her Sons: Muhammad Held in His First Loving Red Sea with
@@ -208849,6 +208152,145 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2029697211}
   m_CullTransparentMesh: 1
+--- !u!1 &2030354823
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2030354824}
+  - component: {fileID: 2030354826}
+  - component: {fileID: 2030354825}
+  m_Layer: 0
+  m_Name: Text (TMP)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &2030354824
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2030354823}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1031608006}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &2030354825
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2030354823}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: 'Self Guided Tour
+
+    ---------
+
+    Explore as you please. Use mouse
+    and click controls to progress.'
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 45
+  m_fontSizeBase: 36
+  m_fontWeight: 400
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 18
+  m_fontSizeMax: 45
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_enableWordWrapping: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 1
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &2030354826
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2030354823}
+  m_CullTransparentMesh: 1
 --- !u!1 &2032558672
 GameObject:
   m_ObjectHideFlags: 0
@@ -208866,7 +208308,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &2032558673
 RectTransform:
   m_ObjectHideFlags: 0

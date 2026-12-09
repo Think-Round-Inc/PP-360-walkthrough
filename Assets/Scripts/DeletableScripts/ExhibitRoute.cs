@@ -14,7 +14,7 @@ internal static class ExhibitRoute
 {
     private static readonly string[] TourPrefixes =
     {
-        "Ch", "Je", "Bu", "Hi", "Ta", "In", "Mu", "Ea", "Do"
+        "Ch", "Je", "Mu", "Hi", "In", "Bu", "Ta", "Ea", "Do"
     };
 
     private static readonly Regex StopName = new Regex(@"^([A-Za-z]{2})[A-Za-z]{2}(\d{2})([A-Za-z]+)-(\d+)$");

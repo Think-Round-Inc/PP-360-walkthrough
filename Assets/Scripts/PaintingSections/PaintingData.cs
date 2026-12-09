@@ -8,6 +8,7 @@ public sealed class PaintingDataHolder
     public string paintingName;
     [FormerlySerializedAs("extraPaintingInfo")]
     [TextArea(3, 10)] public string audioCaptions;
+    [Tooltip("Used in scenes without a Painting Audio Catalog.")]
     public AudioClip paintingClip;
     [HideInInspector] public Color paintingTextureColor = Color.white;
 }

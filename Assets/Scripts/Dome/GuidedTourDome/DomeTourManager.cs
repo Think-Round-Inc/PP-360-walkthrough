@@ -31,11 +31,11 @@ public class DomeTourManager : MonoBehaviour
     {
         "Christians",
         "Jews",
-        "Buddhists/Jains",
+        "Muslims",
         "Hindus",
-        "Taoists",
         "Indigenous",
-        "Muslims"
+        "Buddhists/Jains",
+        "Taoists"
     };
 
     private static readonly string[] ArtTitles =
