@@ -38,7 +38,7 @@ RenderSettings:
   m_ReflectionIntensity: 1
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 0}
-  m_IndirectSpecularColor: {r: 0.015531375, g: 0.014462922, b: 0.013482809, a: 1}
+  m_IndirectSpecularColor: {r: 0.015542584, g: 0.014445028, b: 0.013489606, a: 1}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -148432,7 +148432,7 @@ PrefabInstance:
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[12].paintingImage
       value: 
-      objectReference: {fileID: 21300000, guid: 61d605d3781156e4c9e21c89d5b6065f, type: 3}
+      objectReference: {fileID: 21300000, guid: eae24f745e83e054384a4a8640c73ee6, type: 3}
     - target: {fileID: 473966377750500467, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.Array.data[13].paintingImage
       value: 
@@ -149032,7 +149032,7 @@ PrefabInstance:
     - target: {fileID: 762386239989049009, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingImage
       value: 
-      objectReference: {fileID: 21300000, guid: 61d605d3781156e4c9e21c89d5b6065f, type: 3}
+      objectReference: {fileID: 21300000, guid: eae24f745e83e054384a4a8640c73ee6, type: 3}
     - target: {fileID: 762386239989049009, guid: 6c2f161bcd1894c409c0cc5142ed56c8, type: 3}
       propertyPath: paintingData.paintingTextureColor.b
       value: 0.7058824
