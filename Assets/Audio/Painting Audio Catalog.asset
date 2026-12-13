@@ -301,6 +301,8 @@ MonoBehaviour:
   - clip: {fileID: 8300000, guid: 0a650a1b0ee964e7ea791a185c8f0e82, type: 3}
     paintings:
     - {fileID: 21300000, guid: 63c585601172f2b4eabf6ce7719bfa6c, type: 3}
+  - clip: {fileID: 8300000, guid: 0a9e90d2405e74f82b5c800cd1ea3700, type: 3}
+    paintings:
     - {fileID: 21300000, guid: 38cf0912bf1975248a12555908a8e817, type: 3}
     - {fileID: 21300000, guid: a506fbaa88be84846ba303c945eeb89a, type: 3}
     - {fileID: 21300000, guid: 867a1178aac39014eb9c00dd87edad1e, type: 3}
@@ -375,6 +377,8 @@ MonoBehaviour:
     - {fileID: 21300000, guid: b7a6df6add9cc3f4d9a9a2442aa79036, type: 3}
     - {fileID: 21300000, guid: 854635ba1defc1444bac32b6eeb2a6f0, type: 3}
     - {fileID: 21300000, guid: 01bb1c487c322f14d93376811ed1fcd5, type: 3}
+  - clip: {fileID: 8300000, guid: 436db04d3f2a6464ebf7d4022ef16ac0, type: 3}
+    paintings:
     - {fileID: 21300000, guid: 2dd75f91a3e341c449bd29da8923f579, type: 3}
     - {fileID: 21300000, guid: 5901d012e7a8e864bb71549f277d4ae6, type: 3}
     - {fileID: 21300000, guid: a617ae5cd15286d4f9650f5d5ded278b, type: 3}
