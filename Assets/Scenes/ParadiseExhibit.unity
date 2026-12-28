@@ -402,6 +402,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: f7320600a1783924bb74a04854bd136e, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (13)
@@ -548,6 +552,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 15636519ad384f3449c4e0ed764b84a8, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (12)
@@ -690,6 +698,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 637d1f5326d3ca24788385f3aa36cbb7, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (17)
@@ -832,6 +844,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: acf8a91584d803441b84c74d026d1504, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (22)
@@ -1108,6 +1124,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 6dc30a1827b6a1549bcbeecf37d1b483, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (23)
@@ -1405,6 +1425,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 83e16c451dc24924eb282a2de6122449, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (24)
@@ -1722,6 +1746,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 637d1f5326d3ca24788385f3aa36cbb7, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (17)
@@ -1868,6 +1896,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 83e16c451dc24924eb282a2de6122449, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (16)
@@ -2254,6 +2286,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: acf8a91584d803441b84c74d026d1504, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (22)
@@ -2643,6 +2679,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 0aa9a3983430d0645bc70328c0407f60, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (12)
@@ -3083,6 +3123,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 3d534b6ccead8974488635e195607925, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (15)
@@ -3309,6 +3353,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 83e16c451dc24924eb282a2de6122449, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (30)
@@ -4719,6 +4767,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 361b449085cc1be4b88788bc8271e59e, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (25)
@@ -4865,6 +4917,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: acf8a91584d803441b84c74d026d1504, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (22)
@@ -5166,6 +5222,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 38effb43afe915747947e8cb9458441f, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (27)
@@ -5308,6 +5368,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: f7320600a1783924bb74a04854bd136e, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (13)
@@ -5450,6 +5514,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 5441ff0876991bd4e9fa05050c90d8c0, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (29)
@@ -6424,6 +6492,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 83e16c451dc24924eb282a2de6122449, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (24)
@@ -6566,6 +6638,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: a7e4a536956a8374c96ef4b4559673d1, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (12)
@@ -7084,6 +7160,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 361b449085cc1be4b88788bc8271e59e, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (25)
@@ -7633,6 +7713,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 6f2c850c84be3354291694c636457239, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (26)
@@ -7990,6 +8074,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: f7320600a1783924bb74a04854bd136e, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (13)
@@ -8420,6 +8508,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 83e16c451dc24924eb282a2de6122449, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (24)
@@ -8696,6 +8788,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: c6305882d25465545b3243c471a70cb8, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (14)
@@ -8842,6 +8938,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 2357532d955b327499a32dac9497a7a4, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (28)
@@ -9194,6 +9294,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1ab67984b4e555546804e2e4fea09c1e, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (19)
@@ -9345,6 +9449,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: acf8a91584d803441b84c74d026d1504, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (22)
@@ -9633,6 +9741,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 637d1f5326d3ca24788385f3aa36cbb7, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (17)
@@ -9913,6 +10025,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 0aa9a3983430d0645bc70328c0407f60, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (12)
@@ -38870,6 +38986,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 38effb43afe915747947e8cb9458441f, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (27)
@@ -39016,6 +39136,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 6dc30a1827b6a1549bcbeecf37d1b483, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (23)
@@ -39711,6 +39835,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 45ec7c6bb8bba784e9b38feed7ad9518, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (21)
@@ -39857,6 +39985,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1ab67984b4e555546804e2e4fea09c1e, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (19)
@@ -71463,6 +71595,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 83e16c451dc24924eb282a2de6122449, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (16)
@@ -73196,6 +73332,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 83e16c451dc24924eb282a2de6122449, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (24)
@@ -73806,6 +73946,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 83e16c451dc24924eb282a2de6122449, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (16)
@@ -74530,6 +74674,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 361b449085cc1be4b88788bc8271e59e, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (25)
@@ -74676,6 +74824,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 6f2c850c84be3354291694c636457239, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (26)
@@ -74956,6 +75108,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 5441ff0876991bd4e9fa05050c90d8c0, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (29)
@@ -75697,6 +75853,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 5441ff0876991bd4e9fa05050c90d8c0, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (29)
@@ -75839,6 +75999,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1ab67984b4e555546804e2e4fea09c1e, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (19)
@@ -76693,6 +76857,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 15636519ad384f3449c4e0ed764b84a8, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (12)
@@ -76835,6 +77003,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 38effb43afe915747947e8cb9458441f, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (27)
@@ -76981,6 +77153,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: a7e4a536956a8374c96ef4b4559673d1, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (12)
@@ -77127,6 +77303,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 38effb43afe915747947e8cb9458441f, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (27)
@@ -77917,6 +78097,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1fa592b7e2550ed4f8cf7d8e1ffdfbd5, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (12)
@@ -78120,6 +78304,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 6dc30a1827b6a1549bcbeecf37d1b483, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (23)
@@ -78368,6 +78556,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 361b449085cc1be4b88788bc8271e59e, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (25)
@@ -78514,6 +78706,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1fa592b7e2550ed4f8cf7d8e1ffdfbd5, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (12)
@@ -78691,6 +78887,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 10f16f9aada831c4aaf146279c9631b9, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (20)
@@ -79151,6 +79351,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 45ec7c6bb8bba784e9b38feed7ad9518, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (21)
@@ -79797,6 +80001,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 45ec7c6bb8bba784e9b38feed7ad9518, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (21)
@@ -80344,6 +80552,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 6dc30a1827b6a1549bcbeecf37d1b483, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (23)
@@ -80994,6 +81206,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: f7320600a1783924bb74a04854bd136e, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (13)
@@ -81483,6 +81699,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 6f2c850c84be3354291694c636457239, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (26)
@@ -81629,6 +81849,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 83e16c451dc24924eb282a2de6122449, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (30)
@@ -82166,6 +82390,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 6f2c850c84be3354291694c636457239, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (18)
@@ -82587,6 +82815,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 15636519ad384f3449c4e0ed764b84a8, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (12)
@@ -109564,6 +109796,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 6f2c850c84be3354291694c636457239, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (26)
@@ -109710,6 +109946,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: a7e4a536956a8374c96ef4b4559673d1, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (12)
@@ -109856,6 +110096,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 83e16c451dc24924eb282a2de6122449, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (30)
@@ -110002,6 +110246,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 3d534b6ccead8974488635e195607925, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (15)
@@ -110329,6 +110577,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 6f2c850c84be3354291694c636457239, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (18)
@@ -110475,6 +110727,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1fa592b7e2550ed4f8cf7d8e1ffdfbd5, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (12)
@@ -110654,6 +110910,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: c6305882d25465545b3243c471a70cb8, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (14)
@@ -110800,6 +111060,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 0aa9a3983430d0645bc70328c0407f60, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (12)
@@ -111435,6 +111699,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1fa592b7e2550ed4f8cf7d8e1ffdfbd5, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (12)
@@ -112120,6 +112388,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 3d534b6ccead8974488635e195607925, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (15)
@@ -112262,6 +112534,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 15636519ad384f3449c4e0ed764b84a8, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (12)
@@ -112985,6 +113261,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 6f2c850c84be3354291694c636457239, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (18)
@@ -114005,6 +114285,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 83e16c451dc24924eb282a2de6122449, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (16)
@@ -114360,6 +114644,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 637d1f5326d3ca24788385f3aa36cbb7, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (17)
@@ -114502,6 +114790,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 45ec7c6bb8bba784e9b38feed7ad9518, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (21)
@@ -115153,6 +115445,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: c6305882d25465545b3243c471a70cb8, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (14)
@@ -115673,6 +115969,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1ab67984b4e555546804e2e4fea09c1e, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (19)
@@ -116081,6 +116381,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 637d1f5326d3ca24788385f3aa36cbb7, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (17)
@@ -117183,6 +117487,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 6f2c850c84be3354291694c636457239, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (18)
@@ -118074,6 +118382,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 6f2c850c84be3354291694c636457239, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (26)
@@ -119000,6 +119312,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 6f2c850c84be3354291694c636457239, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (18)
@@ -119146,6 +119462,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 45ec7c6bb8bba784e9b38feed7ad9518, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (21)
@@ -119373,6 +119693,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 637d1f5326d3ca24788385f3aa36cbb7, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (17)
@@ -120829,6 +121153,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 2357532d955b327499a32dac9497a7a4, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (28)
@@ -120971,6 +121299,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1fa592b7e2550ed4f8cf7d8e1ffdfbd5, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (12)
@@ -121326,6 +121658,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 10f16f9aada831c4aaf146279c9631b9, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (20)
@@ -121477,6 +121813,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1ab67984b4e555546804e2e4fea09c1e, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (19)
@@ -121699,6 +122039,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 15636519ad384f3449c4e0ed764b84a8, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (12)
@@ -121845,6 +122189,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 361b449085cc1be4b88788bc8271e59e, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (25)
@@ -122795,6 +123143,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 83e16c451dc24924eb282a2de6122449, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (24)
@@ -122941,6 +123293,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1ab67984b4e555546804e2e4fea09c1e, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (19)
@@ -123972,6 +124328,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 361b449085cc1be4b88788bc8271e59e, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (25)
@@ -124565,6 +124925,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 3d534b6ccead8974488635e195607925, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (15)
@@ -125463,6 +125827,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 38effb43afe915747947e8cb9458441f, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (27)
@@ -125609,6 +125977,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 83e16c451dc24924eb282a2de6122449, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (24)
@@ -125755,6 +126127,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 6dc30a1827b6a1549bcbeecf37d1b483, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (23)
@@ -126041,6 +126417,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1fa592b7e2550ed4f8cf7d8e1ffdfbd5, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (12)
@@ -126897,6 +127277,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 6f2c850c84be3354291694c636457239, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (18)
@@ -127039,6 +127423,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 2357532d955b327499a32dac9497a7a4, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (28)
@@ -127500,6 +127888,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: f7320600a1783924bb74a04854bd136e, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (13)
@@ -128389,6 +128781,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: a7e4a536956a8374c96ef4b4559673d1, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (12)
@@ -128665,6 +129061,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 6f2c850c84be3354291694c636457239, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (26)
@@ -129264,6 +129664,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: a7e4a536956a8374c96ef4b4559673d1, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (12)
@@ -129476,6 +129880,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 6f2c850c84be3354291694c636457239, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (26)
@@ -130281,6 +130689,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 83e16c451dc24924eb282a2de6122449, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (16)
@@ -130730,6 +131142,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 6dc30a1827b6a1549bcbeecf37d1b483, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (23)
@@ -131041,6 +131457,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: f7320600a1783924bb74a04854bd136e, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (13)
@@ -131487,6 +131907,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 3d534b6ccead8974488635e195607925, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (15)
@@ -159106,6 +159530,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: a7e4a536956a8374c96ef4b4559673d1, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (12)
@@ -160051,6 +160479,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 2357532d955b327499a32dac9497a7a4, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (28)
@@ -160249,6 +160681,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 10f16f9aada831c4aaf146279c9631b9, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (20)
@@ -160492,6 +160928,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 5441ff0876991bd4e9fa05050c90d8c0, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (29)
@@ -160770,6 +161210,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 15636519ad384f3449c4e0ed764b84a8, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (12)
@@ -161038,6 +161482,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: acf8a91584d803441b84c74d026d1504, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (22)
@@ -161184,6 +161632,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 0aa9a3983430d0645bc70328c0407f60, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (12)
@@ -161683,6 +162135,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 83e16c451dc24924eb282a2de6122449, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (30)
@@ -162710,6 +163166,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 637d1f5326d3ca24788385f3aa36cbb7, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (17)
@@ -163499,6 +163959,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 10f16f9aada831c4aaf146279c9631b9, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (20)
@@ -164334,6 +164798,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 2357532d955b327499a32dac9497a7a4, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (28)
@@ -164754,6 +165222,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 10f16f9aada831c4aaf146279c9631b9, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (20)
@@ -164900,6 +165372,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 5441ff0876991bd4e9fa05050c90d8c0, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (29)
@@ -165960,6 +166436,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 5441ff0876991bd4e9fa05050c90d8c0, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (29)
@@ -166111,6 +166591,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 0aa9a3983430d0645bc70328c0407f60, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (12)
@@ -166422,6 +166906,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 6dc30a1827b6a1549bcbeecf37d1b483, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (23)
@@ -196897,6 +197385,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: a7e4a536956a8374c96ef4b4559673d1, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (12)
@@ -197972,6 +198464,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 83e16c451dc24924eb282a2de6122449, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (24)
@@ -198293,6 +198789,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 45ec7c6bb8bba784e9b38feed7ad9518, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (21)
@@ -198514,6 +199014,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: c6305882d25465545b3243c471a70cb8, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (14)
@@ -198794,6 +199298,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: f7320600a1783924bb74a04854bd136e, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (13)
@@ -198940,6 +199448,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 83e16c451dc24924eb282a2de6122449, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (16)
@@ -199426,6 +199938,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1ab67984b4e555546804e2e4fea09c1e, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (19)
@@ -199572,6 +200088,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 10f16f9aada831c4aaf146279c9631b9, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (20)
@@ -199714,6 +200234,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: acf8a91584d803441b84c74d026d1504, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (22)
@@ -199860,6 +200384,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 38effb43afe915747947e8cb9458441f, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (27)
@@ -200213,6 +200741,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 45ec7c6bb8bba784e9b38feed7ad9518, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (21)
@@ -200435,6 +200967,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: c6305882d25465545b3243c471a70cb8, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (14)
@@ -200581,6 +201117,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 83e16c451dc24924eb282a2de6122449, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (16)
@@ -201247,6 +201787,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 2357532d955b327499a32dac9497a7a4, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (28)
@@ -201389,6 +201933,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 38effb43afe915747947e8cb9458441f, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (27)
@@ -201535,6 +202083,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 15636519ad384f3449c4e0ed764b84a8, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (12)
@@ -232017,6 +232569,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: acf8a91584d803441b84c74d026d1504, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (22)
@@ -232759,6 +233315,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 5441ff0876991bd4e9fa05050c90d8c0, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (29)
@@ -233179,6 +233739,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 361b449085cc1be4b88788bc8271e59e, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (25)
@@ -233525,6 +234089,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 3d534b6ccead8974488635e195607925, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (15)
@@ -233742,6 +234310,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 0aa9a3983430d0645bc70328c0407f60, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (12)
@@ -234279,6 +234851,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 3d534b6ccead8974488635e195607925, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (15)
@@ -234613,6 +235189,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 2357532d955b327499a32dac9497a7a4, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (28)
@@ -234759,6 +235339,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 10f16f9aada831c4aaf146279c9631b9, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (20)
@@ -235098,6 +235682,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 6f2c850c84be3354291694c636457239, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (18)
@@ -235557,6 +236145,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: c6305882d25465545b3243c471a70cb8, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (14)
@@ -235839,6 +236431,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 83e16c451dc24924eb282a2de6122449, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (30)
@@ -264737,6 +265333,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1fa592b7e2550ed4f8cf7d8e1ffdfbd5, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (12)
@@ -264879,6 +265479,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 83e16c451dc24924eb282a2de6122449, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (30)
@@ -265025,6 +265629,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: c6305882d25465545b3243c471a70cb8, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (14)
@@ -265167,6 +265775,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 83e16c451dc24924eb282a2de6122449, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (30)
@@ -265313,6 +265925,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4857524671907083124, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 0aa9a3983430d0645bc70328c0407f60, type: 2}
     - target: {fileID: 5190620227676609710, guid: 8d39cd0c59eba114aa8b2e47a59d84b6, type: 3}
       propertyPath: m_Name
       value: Stand_c (12)
